@@ -1,78 +1,78 @@
 import { loadData } from './data.js';
 
-const THEME_KEY = 'metro-theme';
-function applyTheme(t) {
-  document.documentElement.setAttribute('data-theme', t);
-  try { localStorage.setItem(THEME_KEY, t); } catch {}
-}
-function initTheme() {
-  let saved = null;
-  try { saved = localStorage.getItem(THEME_KEY); } catch {}
-  const prefersDark = window.matchMedia?.('(prefers-color-scheme: dark)').matches;
-  applyTheme(saved || (prefersDark ? 'dark' : 'light'));
-}
+const THEME_KEY='metro-theme';
+function applyTheme(t){document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem(THEME_KEY,t)}catch{}}
+function initTheme(){let saved=null;try{saved=localStorage.getItem(THEME_KEY)}catch{}applyTheme(saved||(window.matchMedia?.('(prefers-color-scheme: dark)').matches?'dark':'light'))}
 initTheme();
-document.addEventListener('click', e => {
-  const btn = e.target.closest('[data-theme-toggle]');
-  if (btn) applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
-  const burger = e.target.closest('[data-burger]');
-  if (burger) document.querySelector('nav ul')?.classList.toggle('open');
-});
-
-const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
-function skeletonCards(n = 6) {
-  return Array.from({length:n},()=>'<div class="card skeleton"><div class="poster"></div><div class="line"></div><div class="line short"></div></div>').join('');
+document.addEventListener('click',e=>{const t=e.target.closest('[data-theme-toggle]');if(t)applyTheme(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark');const b=e.target.closest('[data-burger]');if(b)document.querySelector('nav ul')?.classList.toggle('open')});
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function skeletonCards(n=6){return Array.from({length:n},()=>'<div class="card skeleton"><div class="poster"></div><div class="line"></div><div class="line short"></div></div>').join('')}
+function badgeFor(m){return m.rightsLabel||({confirmed:'Лицензия подтверждена',source_claim:'Заявлено в исходном каталоге',needs_review:'Права требуют проверки',unknown:'Эфир не подтверждён'}[m.rightsStatus]||'Права не указаны')}
+function cardHtml(m,license){
+ const poster=m.poster?'<img src="'+esc(m.poster)+'" alt="'+esc(m.title)+'" loading="lazy" width="300" height="450">':'<span class="poster-placeholder">'+esc(m.title)+'</span>';
+ const detail=license||{};
+ const licenseName=detail.licenseType||(m.license?.name||m.license?.status||'Не установлена');
+ const broadcast=detail.broadcastExplanation||m.broadcastRights?.notes||m.caveat||'Разрешение на телеэфир не подтверждено.';
+ const advertising=detail.advertisingExplanation||'Право на коммерческие рекламные блоки по этой записи не подтверждено.';
+ const platforms=detail.platformExplanation||'На странице есть ссылка на просмотр. Повторная загрузка и монетизация на видеоплощадках отдельно не подтверждены.';
+ const links=[...(m.sourceLinks||[]),...(detail.evidenceLinks||[])].filter((x,i,a)=>x?.url&&a.findIndex(y=>y.url===x.url)===i);
+ if(m.sourceUrl&&!links.some(x=>x.url===m.sourceUrl))links.unshift({label:'Страница источника',url:m.sourceUrl});
+ return '<article class="card film-card"><div class="poster">'+poster+'</div><h3>'+esc(m.title)+'</h3><div class="meta">'+esc([m.year,m.country,m.duration].filter(Boolean).join(' · '))+'</div><span class="rights-badge rights-'+esc(m.rightsStatus||'unknown')+'">'+esc(badgeFor(m))+'</span><div class="card-quicklinks">'+(m.watchUrl?'<a href="'+esc(m.watchUrl)+'" target="_blank" rel="noopener noreferrer">Смотреть ↗</a>':'')+'<a href="licenses/#'+encodeURIComponent(m.licenseId||m.id)+'">Лицензия</a></div><details class="film-details"><summary>Подробно: источник и права</summary><dl><dt>Страна</dt><dd>'+esc(m.country||'Не указана')+'</dd><dt>Год / длительность</dt><dd>'+esc([m.year,m.duration].filter(Boolean).join(' · ')||'Не указано')+'</dd><dt>Жанр</dt><dd>'+esc(m.genre||'Не указан')+'</dd><dt>Режиссёр / язык</dt><dd>'+esc([m.director,m.language].filter(Boolean).join(' · ')||'Не указано')+'</dd><dt>Источник в каталоге</dt><dd>'+esc((m.catalogGroups||[m.catalogGroup||'']).join(' / '))+'</dd><dt>Лицензия в записи</dt><dd>'+esc(licenseName)+'</dd><dt>Эфир</dt><dd>'+esc(broadcast)+'</dd><dt>Реклама</dt><dd>'+esc(advertising)+'</dd><dt>YouTube и другие площадки</dt><dd>'+esc(platforms)+'</dd><dt>Комментарий</dt><dd>'+esc(m.license?.notes||m.caveat||'Проверьте карточку первоисточника и конкретную копию фильма.')+'</dd></dl><div class="license-links">'+links.map(x=>'<a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.label||'Источник')+' ↗</a>').join('')+'</div></details></article>';
 }
-function renderCatalog(el, items) {
-  if (!items.length) { el.innerHTML = '<p class="empty-state">Каталог пока пуст.</p>'; return; }
-  el.innerHTML = items.map(m => {
-    const poster = m.poster ? '<img src="'+esc(m.poster)+'" alt="'+esc(m.title)+'" loading="lazy" width="300" height="450">' : '<span class="poster-placeholder">'+esc(m.title)+'</span>';
-    return '<article class="card"><div class="poster">'+poster+'</div><h3>'+esc(m.title)+'</h3><div class="meta">'+esc([m.year,m.country,m.duration].filter(Boolean).join(' · '))+'</div><div class="card-quicklinks"><a href="'+esc(m.watchUrl)+'" target="_blank" rel="noopener noreferrer">Смотреть ↗</a><a class="card-license-link" href="licenses/#'+encodeURIComponent(m.licenseId||m.id)+'">Права и лицензия</a></div></article>';
-  }).join('');
+function renderCatalog(el,items,licenses,limit=12){
+ const data=limit?items.slice(0,limit):items;
+ if(!data.length){el.innerHTML='<p class="empty-state">По этим фильтрам ничего не найдено.</p>';return}
+ el.innerHTML=data.map(m=>cardHtml(m,licenses.get(m.id))).join('');
 }
-function renderPremieres(el, items) {
-  if (!items.length) { el.innerHTML = '<p class="empty-state">Премьер пока нет.</p>'; return; }
-  el.innerHTML = items.map(m => '<article class="card"><div class="poster">'+(m.poster?'<img src="'+esc(m.poster)+'" alt="'+esc(m.title)+'" loading="lazy">':'<span class="poster-placeholder">'+esc(m.title)+'</span>')+'</div><h3>'+esc(m.title)+'</h3><div class="meta">'+esc(m.date||'')+'</div></article>').join('');
+function renderPremieres(el,items){if(!items.length){el.innerHTML='<p class="empty-state">Премьер пока нет.</p>';return}el.innerHTML=items.map(m=>'<article class="card"><div class="poster">'+(m.poster?'<img src="'+esc(m.poster)+'" alt="'+esc(m.title)+'" loading="lazy">':'<span class="poster-placeholder">'+esc(m.title)+'</span>')+'</div><h3>'+esc(m.title)+'</h3><div class="meta">'+esc(m.date||'')+'</div></article>').join('')}
+function renderSchedule(el,items){if(!items.length){el.innerHTML='<p class="empty-state">Расписание пока не опубликовано.</p>';return}el.innerHTML=items.map(s=>'<div class="schedule-item"><span class="time">'+esc(s.time)+'</span><span class="title">'+esc(s.title)+'</span></div>').join('')}
+function renderLicenses(el,list){if(!list.length){el.innerHTML='<p class="empty-state">Подробные сведения о лицензиях пока не загружены.</p>';return}el.innerHTML=list.map(x=>'<article class="license-card" id="'+esc(x.id)+'"><span class="license-badge '+(x.licenseStatus==='confirmed'?'':'uncertain')+'">'+(x.licenseStatus==='confirmed'?'Тип лицензии указан':'Нужно уточнение')+'</span><h2>'+esc(x.title)+'</h2><p class="license-sub">'+esc([x.year,x.duration].filter(Boolean).join(' · '))+'</p><dl><dt>Тип лицензии</dt><dd><a href="'+esc(x.licenseUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(x.licenseType)+'</a></dd><dt>Публичный / телеэфир</dt><dd>'+esc(x.broadcastExplanation)+'</dd><dt>Коммерция и рекламные блоки</dt><dd>'+esc(x.advertisingExplanation)+'</dd><dt>YouTube и другие площадки</dt><dd>'+esc(x.platformExplanation)+'</dd><dt>Как указать автора</dt><dd>'+esc(x.attribution)+'</dd><dt>Изменения фильма</dt><dd>'+esc(x.modifications)+'</dd><dt>Комментарий источника</dt><dd>'+esc(x.notes||'См. ссылки на первоисточники ниже.')+'</dd></dl><div class="license-links">'+(x.watchUrl?'<a href="'+esc(x.watchUrl)+'" target="_blank" rel="noopener noreferrer">Открыть просмотр ↗</a>':'')+(x.evidenceLinks||[]).map(l=>'<a href="'+esc(l.url)+'" target="_blank" rel="noopener noreferrer">'+esc(l.label||'Источник')+' ↗</a>').join('')+'</div></article>').join('')}
+function buildFilterOptions(data,selector,key){
+ const el=document.querySelector(selector);if(!el)return;
+ const vals=[...new Set(data.flatMap(m=>{const v=m[key];return Array.isArray(v)?v.map(String):String(v||'').split(',').map(s=>s.trim()).filter(Boolean)}))].filter(Boolean).sort((a,b)=>a.localeCompare(b,'ru'));
+ el.innerHTML='<option value="">Все</option>'+vals.map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join('');
 }
-function renderSchedule(el, items) {
-  if (!items.length) { el.innerHTML = '<p class="empty-state">Расписание пока не опубликовано.</p>'; return; }
-  el.innerHTML = items.map(s => '<div class="schedule-item"><span class="time">'+esc(s.time)+'</span><span class="title">'+esc(s.title)+'</span></div>').join('');
+function setupCatalogFilters(all,licenses){
+ const grid=document.querySelector('[data-catalog][data-full-catalog]');if(!grid)return;
+ const q=document.querySelector('[data-filter-q]'),genre=document.querySelector('[data-filter-genre]'),country=document.querySelector('[data-filter-country]'),source=document.querySelector('[data-filter-source]'),rights=document.querySelector('[data-filter-rights]'),from=document.querySelector('[data-filter-year-from]'),to=document.querySelector('[data-filter-year-to]'),sort=document.querySelector('[data-filter-sort]');
+ const count=document.querySelector('[data-results-count]'),pager=document.querySelector('[data-pagination]'),prev=document.querySelector('[data-page-prev]'),next=document.querySelector('[data-page-next]'),indicator=document.querySelector('[data-page-indicator]');
+ buildFilterOptions(all,'[data-filter-genre]','genre');buildFilterOptions(all,'[data-filter-country]','country');
+ const pageSize=36;let page=1,filtered=[];
+ const run=()=>{
+  const text=(q?.value||'').trim().toLocaleLowerCase('ru'),g=genre?.value||'',c=country?.value||'',s=source?.value||'',r=rights?.value||'',lo=Number(from?.value)||null,hi=Number(to?.value)||null;
+  filtered=all.filter(m=>{
+   const full=[m.title,m.originalTitle,m.description,m.director,m.language,m.license?.status,m.license?.notes,m.broadcastRights?.notes,m.catalogGroup,...(m.catalogGroups||[])].join(' ').toLocaleLowerCase('ru');
+   const groups=m.catalogGroups||[m.catalogGroup||''];
+   const genres=String(m.genre||'').split(',').map(x=>x.trim());
+   return (!text||full.includes(text))&&(!g||genres.includes(g))&&(!c||String(m.country||'')===c)&&(!s||groups.includes(s))&&(!r||m.rightsStatus===r)&&(!lo||(m.year&&m.year>=lo))&&(!hi||(m.year&&m.year<=hi));
+  });
+  const mode=sort?.value||'year-desc';
+  filtered.sort((a,b)=>mode==='title'?a.title.localeCompare(b.title,'ru'):mode==='year-asc'?(a.year||0)-(b.year||0):((b.year||0)-(a.year||0))||a.title.localeCompare(b.title,'ru'));
+  const max=Math.max(1,Math.ceil(filtered.length/pageSize));page=Math.min(page,max);
+  renderCatalog(grid,filtered.slice((page-1)*pageSize,page*pageSize),licenses,0);
+  if(count)count.textContent='Найдено: '+filtered.length.toLocaleString('ru-RU')+' из '+all.length.toLocaleString('ru-RU')+' фильмов';
+  if(indicator)indicator.textContent='Страница '+page+' из '+max;
+  if(prev)prev.disabled=page<=1;if(next)next.disabled=page>=max;if(pager)pager.hidden=filtered.length<=pageSize;
+ };
+ for(const el of [q,genre,country,source,rights,from,to,sort])el?.addEventListener(el===q?'input':'change',()=>{page=1;run()});
+ document.querySelector('[data-filter-reset]')?.addEventListener('click',()=>{for(const el of [q,genre,country,source,rights,from,to])if(el)el.value='';if(sort)sort.value='year-desc';page=1;run()});
+ prev?.addEventListener('click',()=>{if(page>1){page--;run();grid.scrollIntoView({block:'start',behavior:'smooth'})}});
+ next?.addEventListener('click',()=>{page++;run();grid.scrollIntoView({block:'start',behavior:'smooth'})});
+ run();
 }
-function renderLicenses(el, list) {
-  if (!list.length) { el.innerHTML = '<p class="empty-state">Подробные сведения о лицензиях пока не загружены.</p>'; return; }
-  el.innerHTML = list.map(x => '<article class="license-card" id="'+esc(x.id)+'"><span class="license-badge '+(x.licenseStatus==='confirmed'?'':'uncertain')+'">'+(x.licenseStatus==='confirmed'?'Тип лицензии указан':'Нужно уточнение')+'</span><h2>'+esc(x.title)+'</h2><p class="license-sub">'+esc([x.year,x.duration].filter(Boolean).join(' · '))+'</p><dl><dt>Тип лицензии</dt><dd><a href="'+esc(x.licenseUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(x.licenseType)+'</a></dd><dt>Публичный / телеэфир</dt><dd>'+esc(x.broadcastExplanation)+'</dd><dt>Коммерция и рекламные блоки</dt><dd>'+esc(x.advertisingExplanation)+'</dd><dt>YouTube и другие площадки</dt><dd>'+esc(x.platformExplanation)+'</dd><dt>Как указать автора</dt><dd>'+esc(x.attribution)+'</dd><dt>Изменения фильма</dt><dd>'+esc(x.modifications)+'</dd><dt>Комментарий источника</dt><dd>'+esc(x.notes||'См. ссылки на первоисточники ниже.')+'</dd></dl><div class="license-links">'+(x.watchUrl?'<a href="'+esc(x.watchUrl)+'" target="_blank" rel="noopener noreferrer">Открыть просмотр ↗</a>':'')+(x.evidenceLinks||[]).map(l=>'<a href="'+esc(l.url)+'" target="_blank" rel="noopener noreferrer">'+esc(l.label||'Источник')+' ↗</a>').join('')+'</div></article>').join('');
-}
-async function renderLicensePage() {
-  const el=document.querySelector('[data-license-list]');
-  if (!el) return;
-  try {
-    const res=await fetch(new URL('data/license_details.json',document.baseURI),{cache:'no-store'});
-    if (!res.ok) throw new Error('HTTP '+res.status);
-    const data=await res.json();
-    renderLicenses(el,data.films||[]);
-    const y=document.querySelector('[data-youtube-guidance]');
-    const o=document.querySelector('[data-platform-guidance]');
-    if(y) y.textContent=data.platformGuidance?.youtube||'';
-    if(o) o.textContent=data.platformGuidance?.otherPlatforms||'';
-  } catch (e) { console.error('License details failed to load',e); el.innerHTML='<p class="empty-state">Не удалось загрузить список лицензий.</p>'; }
-}
-async function boot() {
-  document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date().getFullYear());
-  const cat=document.querySelector('[data-catalog]');
-  const pre=document.querySelector('[data-premieres]');
-  const sch=document.querySelector('[data-schedule]');
-  if(cat) cat.innerHTML=skeletonCards(6);
-  if(pre) pre.innerHTML=skeletonCards(3);
-  if(sch) sch.innerHTML='<p class="empty-state">Загружаем расписание…</p>';
-  try {
-    const data=await loadData();
-    if(cat) renderCatalog(cat,data.catalog||[]);
-    if(pre) renderPremieres(pre,data.premieres||[]);
-    if(sch) renderSchedule(sch,data.schedule||[]);
-  } catch(e) {
-    console.error('Site data failed to load',e);
-    for(const el of [cat,pre,sch]) if(el) el.innerHTML='<p class="empty-state">Не удалось загрузить данные. Попробуйте обновить страницу.</p>';
-  }
-  await renderLicensePage();
+async function renderLicensePage(){const el=document.querySelector('[data-license-list]');if(!el)return;try{const r=await fetch(new URL('data/license_details.json',document.baseURI),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const d=await r.json();renderLicenses(el,d.films||[]);const y=document.querySelector('[data-youtube-guidance]'),o=document.querySelector('[data-platform-guidance]');if(y)y.textContent=d.platformGuidance?.youtube||'';if(o)o.textContent=d.platformGuidance?.otherPlatforms||''}catch(e){console.error('License details failed',e);el.innerHTML='<p class="empty-state">Не удалось загрузить список лицензий.</p>'}}
+async function boot(){
+ document.querySelectorAll('[data-year]').forEach(x=>x.textContent=new Date().getFullYear());
+ const cat=document.querySelector('[data-catalog]'),pre=document.querySelector('[data-premieres]'),sch=document.querySelector('[data-schedule]');
+ if(cat&&!cat.hasAttribute('data-full-catalog'))cat.innerHTML=skeletonCards(6);
+ try{
+  const data=await loadData();
+  const licenses=new Map();
+  try{const r=await fetch(new URL('data/license_details.json',document.baseURI),{cache:'no-store'});if(r.ok){const d=await r.json();for(const x of d.films||[])licenses.set(x.id,x)}}catch{}
+  if(cat?.hasAttribute('data-full-catalog'))setupCatalogFilters(data.catalog||[],licenses);else if(cat)renderCatalog(cat,data.catalog||[],licenses,12);
+  if(pre)renderPremieres(pre,data.premieres||[]);
+  if(sch)renderSchedule(sch,data.schedule||[]);
+ }catch(e){console.error('Site data failed to load',e);for(const el of [cat,pre,sch])if(el)el.innerHTML='<p class="empty-state">Не удалось загрузить данные. Попробуйте обновить страницу.</p>'}
+ await renderLicensePage();
 }
 boot();
