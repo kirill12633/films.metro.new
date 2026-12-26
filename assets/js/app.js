@@ -27,9 +27,13 @@ function renderCatalog(el,items,licenses,limit=12){
 function renderPremieres(el,items){if(!items.length){el.innerHTML='<p class="empty-state">Премьер пока нет.</p>';return}el.innerHTML=items.map(m=>'<article class="card"><div class="poster">'+(m.poster?'<img src="'+esc(m.poster)+'" alt="'+esc(m.title)+'" loading="lazy">':'<span class="poster-placeholder">'+esc(m.title)+'</span>')+'</div><h3>'+esc(m.title)+'</h3><div class="meta">'+esc(m.date||'')+'</div></article>').join('')}
 function renderSchedule(el,items){if(!items.length){el.innerHTML='<p class="empty-state">Расписание пока не опубликовано.</p>';return}el.innerHTML=items.map(s=>'<div class="schedule-item"><span class="time">'+esc(s.time)+'</span><span class="title">'+esc(s.title)+'</span></div>').join('')}
 function renderLicenses(el,list){if(!list.length){el.innerHTML='<p class="empty-state">Подробные сведения о лицензиях пока не загружены.</p>';return}el.innerHTML=list.map(x=>'<article class="license-card" id="'+esc(x.id)+'"><span class="license-badge '+(x.licenseStatus==='confirmed'?'':'uncertain')+'">'+(x.licenseStatus==='confirmed'?'Тип лицензии указан':'Нужно уточнение')+'</span><h2>'+esc(x.title)+'</h2><p class="license-sub">'+esc([x.year,x.duration].filter(Boolean).join(' · '))+'</p><dl><dt>Тип лицензии</dt><dd><a href="'+esc(x.licenseUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(x.licenseType)+'</a></dd><dt>Публичный / телеэфир</dt><dd>'+esc(x.broadcastExplanation)+'</dd><dt>Коммерция и рекламные блоки</dt><dd>'+esc(x.advertisingExplanation)+'</dd><dt>YouTube и другие площадки</dt><dd>'+esc(x.platformExplanation)+'</dd><dt>Как указать автора</dt><dd>'+esc(x.attribution)+'</dd><dt>Изменения фильма</dt><dd>'+esc(x.modifications)+'</dd><dt>Комментарий источника</dt><dd>'+esc(x.notes||'См. ссылки на первоисточники ниже.')+'</dd></dl><div class="license-links">'+(x.watchUrl?'<a href="'+esc(x.watchUrl)+'" target="_blank" rel="noopener noreferrer">Открыть просмотр ↗</a>':'')+(x.evidenceLinks||[]).map(l=>'<a href="'+esc(l.url)+'" target="_blank" rel="noopener noreferrer">'+esc(l.label||'Источник')+' ↗</a>').join('')+'</div></article>').join('')}
+const GENRE_RULES=[
+ ['Боевик',/action|боевик/i],['Вестерн',/western|вестерн/i],['Военный',/war|военн/i],['Детектив',/mystery|detective|детектив|тайна/i],['Драма',/drama|драм/i],['Документальный',/document|документ/i],['Исторический',/histor|history|истор/i],['Комедия',/comedy|комеди|комед/i],['Криминал',/crime|criminal|кримин/i],['Мелодрама',/romance|romantic|мелодрам|романтич/i],['Мистика и ужасы',/horror|supernatural|ghost|ужас|мистик/i],['Музыкальный',/music|musical|музык/i],['Приключения',/adventure|приключ/i],['Семейный',/family|детский|семейн/i],['Триллер',/thriller|suspense|триллер/i],['Фантастика',/science fiction|sci.?fi|fantasy|фантаст|фэнтези/i],['Короткометражный',/short film|short movie|короткометраж/i],['Немое кино',/silent film|silent movie|немое кино/i],['Анимация',/animation|animated|мультфильм|анимац/i]
+];
+function normalizedGenres(m){const raw=String(m.genre||'');return GENRE_RULES.filter(([,re])=>re.test(raw)).map(([name])=>name)}
 function buildFilterOptions(data,selector,key){
  const el=document.querySelector(selector);if(!el)return;
- const vals=[...new Set(data.flatMap(m=>{const v=m[key];return Array.isArray(v)?v.map(String):String(v||'').split(',').map(s=>s.trim()).filter(Boolean)}))].filter(Boolean).sort((a,b)=>a.localeCompare(b,'ru'));
+ const vals=key==='genre'?[...new Set(data.flatMap(normalizedGenres))].sort((a,b)=>a.localeCompare(b,'ru')):[...new Set(data.flatMap(m=>{const v=m[key];return Array.isArray(v)?v.map(String):String(v||'').split(',').map(s=>s.trim()).filter(Boolean)}))].filter(Boolean).sort((a,b)=>a.localeCompare(b,'ru'));
  el.innerHTML='<option value="">Все</option>'+vals.map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join('');
 }
 function setupCatalogFilters(all,licenses){
@@ -43,7 +47,7 @@ function setupCatalogFilters(all,licenses){
   filtered=all.filter(m=>{
    const full=[m.title,m.originalTitle,m.description,m.director,m.language,m.license?.status,m.license?.notes,m.broadcastRights?.notes,m.catalogGroup,...(m.catalogGroups||[])].join(' ').toLocaleLowerCase('ru');
    const groups=m.catalogGroups||[m.catalogGroup||''];
-   const genres=String(m.genre||'').split(',').map(x=>x.trim());
+   const genres=normalizedGenres(m);
    return (!text||full.includes(text))&&(!g||genres.includes(g))&&(!c||String(m.country||'')===c)&&(!s||groups.includes(s))&&(!r||m.rightsStatus===r)&&(!lo||(m.year&&m.year>=lo))&&(!hi||(m.year&&m.year<=hi));
   });
   const mode=sort?.value||'year-desc';
