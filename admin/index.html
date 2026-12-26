@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+<script>document.write('<base href="'+(location.hostname === 'kirill12633.github.io' ? '/films.metro.new/' : '/')+'">');</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Редактор сетки передач — Metro New</title>
+<meta name="description" content="Локальный редактор телепрограммы Metro New: соберите сетку и скачайте JSON.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header><div class="container header-inner">
+<a href="" class="logo">METRO <span>NEW</span></a>
+<nav><ul><li><a href="">Главная</a></li><li><a href="catalog/">Каталог</a></li><li><a href="premieres/">Премьеры</a></li><li><a href="schedule/">Телепрограмма</a></li><li><a href="live/">Прямой эфир</a></li><li><a href="licenses/">Права и лицензии</a></li></ul></nav>
+<div class="header-actions"><button class="theme-btn" data-theme-toggle aria-label="Переключить тему">◐</button><button class="burger" data-burger aria-label="Меню">☰</button></div>
+</div></header>
+<main class="container planner-page">
+<div class="planner-heading"><div><p class="planner-kicker">METRO NEW · ИНСТРУМЕНТ</p><h1>Редактор сетки передач</h1><p class="planner-lead">Соберите порядок передач, задайте время и рекламу, затем скачайте готовый JSON.</p></div><a class="planner-back" href="schedule/">← К телепрограмме</a></div>
+<div class="notice">Черновик сохраняется только в этом браузере. Кнопка скачивания создаёт JSON-файл; чтобы опубликовать сетку на сайте или в эфирной системе, его нужно отдельно загрузить туда. Отметка рекламы — только поле расписания, она не подтверждает права на рекламное использование фильма.</div>
+<div class="planner-grid">
+<section class="planner-panel">
+<h2>Параметры эфира</h2>
+<div class="planner-fields">
+<div class="filter-field"><label for="schedule-date">Дата</label><input id="schedule-date" type="date"></div>
+<div class="filter-field"><label for="start-time">Начало сетки</label><input id="start-time" type="time" value="19:00"></div>
+<div class="filter-field"><label for="entry-type">Что добавить</label><select id="entry-type"><option value="film">Фильм из каталога</option><option value="custom">Свой пункт / реклама / заставка</option></select></div>
+<div class="filter-field" id="film-field"><label for="film-search">Найти фильм</label><input id="film-search" type="search" placeholder="Название фильма…" autocomplete="off"><select id="film-select" size="5" aria-label="Результаты фильмов"></select><button class="planner-small-btn" id="film-details" type="button" disabled>Подробнее о выбранном фильме</button></div>
+<div class="filter-field" id="custom-field" hidden><label for="custom-title">Название пункта</label><input id="custom-title" type="text" maxlength="160" placeholder="Например, рекламный блок"></div>
+<div class="filter-field"><label for="duration">Длительность, минуты</label><input id="duration" type="number" min="1" max="600" value="3"></div>
+<label class="planner-check"><input id="advertising" type="checkbox"><span>Перед передачей будет рекламный блок</span></label>
+<div class="planner-actions"><button class="btn" id="add-entry" type="button">Добавить в сетку</button><button class="planner-secondary" id="clear-schedule" type="button">Очистить список</button></div>
+</div>
+</section>
+<section class="planner-panel">
+<div class="planner-list-head"><h2>Список передач</h2><span id="entry-count" class="planner-count">0 пунктов</span></div>
+<div id="schedule-list" class="planner-list"><p class="empty-state">Добавьте первый пункт в сетку.</p></div>
+<div class="planner-actions planner-export"><button class="btn" id="download-json" type="button">Скачать JSON</button><button class="planner-secondary" id="copy-json" type="button">Копировать JSON</button><label class="planner-secondary planner-file-label">Загрузить JSON<input id="load-json" type="file" accept=".json,application/json" hidden></label></div>
+<p id="planner-status" class="planner-status" aria-live="polite"></p>
+</section>
+</div>
+<section class="planner-panel planner-json-panel"><h2>Предпросмотр JSON</h2><textarea id="json-preview" readonly spellcheck="false" aria-label="Предпросмотр JSON"></textarea></section>
+</main>
+<footer><div class="container"><div class="footer-bottom"><span>© <span data-year></span> Метро New.</span><span><a href="licenses/">Права и лицензии</a> · films.metro.new</span></div></div></footer>
+<script type="module" src="assets/js/app.js?v=planner1"></script><script type="module" src="assets/js/planner.js?v=planner1"></script>
+</body></html>
