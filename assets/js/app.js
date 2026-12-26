@@ -4,7 +4,15 @@ const THEME_KEY='metro-theme';
 function applyTheme(t){document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem(THEME_KEY,t)}catch{}}
 function initTheme(){let saved=null;try{saved=localStorage.getItem(THEME_KEY)}catch{}applyTheme(saved||(window.matchMedia?.('(prefers-color-scheme: dark)').matches?'dark':'light'))}
 initTheme();
-document.addEventListener('click',e=>{const t=e.target.closest('[data-theme-toggle]');if(t)applyTheme(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark');const b=e.target.closest('[data-burger]');if(b)document.querySelector('nav ul')?.classList.toggle('open')});
+let catalogRecords=new Map(),licenseRecords=new Map();
+document.addEventListener('click',e=>{
+ const t=e.target.closest('[data-theme-toggle]');if(t)applyTheme(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark');
+ const b=e.target.closest('[data-burger]');if(b)document.querySelector('nav ul')?.classList.toggle('open');
+ const close=e.target.closest('[data-film-modal-close]');if(close){close.closest('dialog')?.close();return}
+ const open=e.target.closest('[data-film-open]');
+ if(open){const film=catalogRecords.get(open.getAttribute('data-film-open'));if(film)showFilmWindow(film,licenseRecords.get(film.id));return}
+ if(e.target.matches('dialog.film-modal'))e.target.close();
+});
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function skeletonCards(n=6){return Array.from({length:n},()=>'<div class="card skeleton"><div class="poster"></div><div class="line"></div><div class="line short"></div></div>').join('')}
 function badgeFor(m){return m.rightsLabel||({confirmed:'Лицензия подтверждена',source_claim:'Заявлено в исходном каталоге',needs_review:'Права требуют проверки',unknown:'Эфир не подтверждён'}[m.rightsStatus]||'Права не указаны')}
@@ -17,7 +25,19 @@ function cardHtml(m,license){
  const platforms=detail.platformExplanation||'На странице есть ссылка на просмотр. Повторная загрузка и монетизация на видеоплощадках отдельно не подтверждены.';
  const links=[...(m.sourceLinks||[]),...(detail.evidenceLinks||[])].filter((x,i,a)=>x?.url&&a.findIndex(y=>y.url===x.url)===i);
  if(m.sourceUrl&&!links.some(x=>x.url===m.sourceUrl))links.unshift({label:'Страница источника',url:m.sourceUrl});
- return '<article class="card film-card"><div class="poster">'+poster+'</div><h3>'+esc(m.title)+'</h3><div class="meta">'+esc([m.year,m.country,m.duration].filter(Boolean).join(' · '))+'</div><span class="rights-badge rights-'+esc(m.rightsStatus||'unknown')+'">'+esc(badgeFor(m))+'</span><div class="card-quicklinks">'+(m.watchUrl?'<a href="'+esc(m.watchUrl)+'" target="_blank" rel="noopener noreferrer">Смотреть ↗</a>':'')+'<a href="licenses/#'+encodeURIComponent(m.licenseId||m.id)+'">Лицензия</a></div><details class="film-details"><summary>Подробно: источник и права</summary><dl><dt>Страна</dt><dd>'+esc(m.country||'Не указана')+'</dd><dt>Год / длительность</dt><dd>'+esc([m.year,m.duration].filter(Boolean).join(' · ')||'Не указано')+'</dd><dt>Жанр</dt><dd>'+esc(m.genre||'Не указан')+'</dd><dt>Режиссёр / язык</dt><dd>'+esc([m.director,m.language].filter(Boolean).join(' · ')||'Не указано')+'</dd><dt>Источник в каталоге</dt><dd>'+esc((m.catalogGroups||[m.catalogGroup||'']).join(' / '))+'</dd><dt>Лицензия в записи</dt><dd>'+esc(licenseName)+'</dd><dt>Эфир</dt><dd>'+esc(broadcast)+'</dd><dt>Реклама</dt><dd>'+esc(advertising)+'</dd><dt>YouTube и другие площадки</dt><dd>'+esc(platforms)+'</dd><dt>Комментарий</dt><dd>'+esc(m.license?.notes||m.caveat||'Проверьте карточку первоисточника и конкретную копию фильма.')+'</dd></dl><div class="license-links">'+links.map(x=>'<a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.label||'Источник')+' ↗</a>').join('')+'</div></details></article>';
+ return '<article class="card film-card"><div class="poster">'+poster+'</div><h3><button class="film-open" type="button" data-film-open="'+esc(m.id)+'">'+esc(m.title)+'</button></h3><div class="meta">'+esc([m.year,m.country,m.duration].filter(Boolean).join(' · '))+'</div><span class="rights-badge rights-'+esc(m.rightsStatus||'unknown')+'">'+esc(badgeFor(m))+'</span><div class="card-quicklinks">'+(m.watchUrl?'<a href="'+esc(m.watchUrl)+'" target="_blank" rel="noopener noreferrer">Смотреть ↗</a>':'')+'<a href="licenses/#'+encodeURIComponent(m.licenseId||m.id)+'">Лицензия</a></div><details class="film-details"><summary>Подробно: источник и права</summary><dl><dt>Страна</dt><dd>'+esc(m.country||'Не указана')+'</dd><dt>Год / длительность</dt><dd>'+esc([m.year,m.duration].filter(Boolean).join(' · ')||'Не указано')+'</dd><dt>Жанр</dt><dd>'+esc(m.genre||'Не указан')+'</dd><dt>Режиссёр / язык</dt><dd>'+esc([m.director,m.language].filter(Boolean).join(' · ')||'Не указано')+'</dd><dt>Источник в каталоге</dt><dd>'+esc((m.catalogGroups||[m.catalogGroup||'']).join(' / '))+'</dd><dt>Лицензия в записи</dt><dd>'+esc(licenseName)+'</dd><dt>Эфир</dt><dd>'+esc(broadcast)+'</dd><dt>Реклама</dt><dd>'+esc(advertising)+'</dd><dt>YouTube и другие площадки</dt><dd>'+esc(platforms)+'</dd><dt>Комментарий</dt><dd>'+esc(m.license?.notes||m.caveat||'Проверьте карточку первоисточника и конкретную копию фильма.')+'</dd></dl><div class="license-links">'+links.map(x=>'<a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.label||'Источник')+' ↗</a>').join('')+'</div></details></article>';
+}
+function showFilmWindow(m,license){
+ let dialog=document.querySelector('dialog.film-modal');
+ if(!dialog){dialog=document.createElement('dialog');dialog.className='film-modal';dialog.setAttribute('aria-labelledby','film-modal-heading');document.body.append(dialog)}
+ const detail=license||{},links=[...(m.sourceLinks||[]),...(detail.evidenceLinks||[])].filter((x,i,a)=>x?.url&&a.findIndex(y=>y.url===x.url)===i);
+ if(m.sourceUrl&&!links.some(x=>x.url===m.sourceUrl))links.unshift({label:'Страница фильма',url:m.sourceUrl});
+ const licenseName=detail.licenseType||(m.license?.name||m.license?.status||'Не установлена');
+ const broadcast=detail.broadcastExplanation||m.broadcastRights?.notes||m.caveat||'Разрешение на телеэфир не подтверждено.';
+ const advertising=detail.advertisingExplanation||'Коммерческая реклама отдельно не подтверждена.';
+ const platforms=detail.platformExplanation||'Повторная публикация на других площадках отдельно не подтверждена.';
+ dialog.innerHTML='<div class="film-modal-panel"><button type="button" class="film-modal-close" data-film-modal-close aria-label="Закрыть окно">×</button><p class="film-modal-brand">Фильмы Метро New</p><h2 id="film-modal-heading">'+esc(m.title)+'</h2><p class="film-modal-meta">'+esc([m.year,m.country,m.duration].filter(Boolean).join(' · '))+'</p><span class="rights-badge rights-'+esc(m.rightsStatus||'unknown')+'">'+esc(badgeFor(m))+'</span><p class="film-modal-description">'+esc(m.description||'Описание не указано.')+'</p><dl class="film-modal-details"><dt>Оригинальное название</dt><dd>'+esc(m.originalTitle||'Не указано')+'</dd><dt>Жанр</dt><dd>'+esc(m.genre||'Не указан')+'</dd><dt>Режиссёр / язык</dt><dd>'+esc([m.director,m.language].filter(Boolean).join(' · ')||'Не указано')+'</dd><dt>Лицензия</dt><dd>'+esc(licenseName)+'</dd><dt>Телеэфир</dt><dd>'+esc(broadcast)+'</dd><dt>Реклама</dt><dd>'+esc(advertising)+'</dd><dt>YouTube и другие площадки</dt><dd>'+esc(platforms)+'</dd><dt>Комментарий</dt><dd>'+esc(m.license?.notes||m.caveat||'Проверяйте условия по первоисточнику.')+'</dd></dl><div class="film-modal-links">'+(m.watchUrl?'<a class="button" href="'+esc(m.watchUrl)+'" target="_blank" rel="noopener noreferrer">Открыть фильм ↗</a>':'')+'<a href="licenses/#'+encodeURIComponent(m.id)+'">Подробности лицензии</a>'+links.map(x=>'<a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.label||'Источник')+' ↗</a>').join('')+'</div></div>';
+ if(!dialog.open)dialog.showModal();
 }
 function renderCatalog(el,items,licenses,limit=12){
  const data=limit?items.slice(0,limit):items;
@@ -72,7 +92,7 @@ async function boot(){
  try{
   const data=await loadData();
   const licenses=new Map();
-  try{const r=await fetch(new URL('data/license_details.json',document.baseURI),{cache:'no-store'});if(r.ok){const d=await r.json();for(const x of d.films||[])licenses.set(x.id,x)}}catch{}
+  try{const r=await fetch(new URL('data/license_details.json',document.baseURI),{cache:'no-store'});if(r.ok){const d=await r.json();for(const x of d.films||[])licenses.set(x.id,x)}}catch{}\n  catalogRecords=new Map((data.catalog||[]).map(m=>[m.id,m]));licenseRecords=licenses;
   if(cat?.hasAttribute('data-full-catalog'))setupCatalogFilters(data.catalog||[],licenses);else if(cat)renderCatalog(cat,data.catalog||[],licenses,12);
   if(pre)renderPremieres(pre,data.premieres||[]);
   if(sch)renderSchedule(sch,data.schedule||[]);
