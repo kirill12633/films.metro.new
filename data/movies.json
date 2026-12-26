@@ -1,13 +1,56 @@
 {
   "updatedAt": "2026-12-26",
   "counts": {
-    "total": 1082,
-    "verified": 11,
+    "total": 1083,
+    "verified": 12,
     "sourceClaims": 1,
     "needsReview": 991,
     "unknown": 79
   },
   "catalog": [
+    {
+      "id": "commons-knowledge-everyone-001",
+      "title": "Knowledge for Everyone",
+      "originalTitle": "Knowledge for Everyone",
+      "year": 2014,
+      "country": "ЮАР",
+      "genre": "Документальный",
+      "description": "Документальный фильм о школьниках из Южной Африки, которые просят открыть бесплатный доступ к Wikipedia на мобильных телефонах.",
+      "poster": "",
+      "watchUrl": "https://commons.wikimedia.org/wiki/File:Knowledge_for_Everyone.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Knowledge_for_Everyone.webm",
+      "sourceName": "Wikimedia Commons · Wikimedia Foundation",
+      "director": "",
+      "language": "Английский",
+      "duration": "21 мин 26 сек",
+      "ageRating": "Не указан",
+      "type": "short",
+      "catalogGroup": "Commons: лицензия проверена",
+      "rightsStatus": "confirmed",
+      "rightsLabel": "CC BY-SA 3.0 подтверждена",
+      "caveat": "При эфире сохранить авторские титры и указание лицензии. В видео есть официальные знаки Wikimedia: лицензия на фильм не является отдельным разрешением на использование товарных знаков или заявлением об одобрении канала.",
+      "license": {
+        "status": "creative_commons",
+        "name": "CC BY-SA 3.0",
+        "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Knowledge_for_Everyone.webm",
+        "notes": "Страница файла указывает CC BY-SA 3.0 для фильма. Атрибуция: Wikimedia Foundation, Victor Grigas, Charlene Music. Сохранять титры; для изменённой версии соблюдать ShareAlike. В Commons также предупреждение о товарных знаках Wikimedia."
+      },
+      "broadcastRights": {
+        "status": "licensed",
+        "evidenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/legalcode",
+        "notes": "CC BY-SA 3.0 разрешает копирование, распространение и передачу работы при соблюдении атрибуции; коммерческое использование не запрещено. Для телеэфира сохранить авторство/источник/ссылку на лицензию и обозначить изменения. Не создавать впечатление, что Wikimedia одобряет канал; проверить отдельное использование логотипов."
+      },
+      "sourceLinks": [
+        {
+          "label": "Файл и лицензия на Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Knowledge_for_Everyone.webm"
+        },
+        {
+          "label": "CC BY-SA 3.0 · условия",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
     {
       "id": "verified-film-016",
       "title": "Breakfast at the Bodega",
