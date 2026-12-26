@@ -1,0 +1,618 @@
+{
+  "updatedAt": "2026-12-26",
+  "summary": "CC BY и CC BY-SA допускают коммерческое использование при соблюдении атрибуции и остальных условий. Запись об эфире относится только к указанной версии фильма и источникам.",
+  "films": [
+    {
+      "id": "film-065",
+      "title": "Valkaama",
+      "year": 2010,
+      "duration": "1 ч 33 мин",
+      "licenseType": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "confirmed",
+      "broadcastStatus": "allowed_commercial",
+      "commercialUse": true,
+      "adBreaksAroundFilm": "yes",
+      "youtubeAndOtherPlatforms": "allowed_by_license",
+      "broadcastExplanation": "Коммерческий публичный показ/распространение разрешены указанной CC-лицензией при соблюдении её условий.",
+      "advertisingExplanation": "Да: коммерческие рекламные блоки вокруг фильма допустимы. Не удалять титры и не создавать впечатление, что автор поддерживает канал или рекламу.",
+      "platformExplanation": "Повторная публикация на YouTube и других площадках допускается по лицензии с атрибуцией и ShareAlike. Доход по лицензии допустим; правила монетизации площадки и Content ID действуют отдельно.",
+      "attribution": "Tim Baumann. «Valkaama». Лицензия CC BY-SA 3.0. Источник: https://www.valkaama.com/index.php?l=en&page=movie. При распространении адаптации соблюдать ShareAlike. Указать изменения, если они сделаны.",
+      "modifications": "Изменять можно; при распространении адаптации соблюдать ShareAlike и указать изменения.",
+      "watchUrl": "https://www.youtube.com/watch?v=slxpGldXouE",
+      "evidenceLinks": [
+        {
+          "label": "Официальная страница фильма",
+          "url": "https://www.valkaama.com/index.php?l=en&page=movie"
+        },
+        {
+          "label": "Creative Commons · условия",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "label": "Смотреть фильм на YouTube",
+          "url": "https://www.youtube.com/watch?v=slxpGldXouE"
+        }
+      ],
+      "sourceName": "Valkaama — официальный сайт проекта",
+      "notes": "Официальная страница проекта указывает для самого фильма Creative Commons Attribution-ShareAlike 3.0. Страница музыки проекта указывает ту же лицензию для саундтреков Michael Georgi, audioscapist и Matthias Blazejak. Для повторного распространения и эфира указывать автора/источник и лицензию; адаптации распространять под той же лицензией.",
+      "reviewNotes": "Редакционная проверка источника и лицензии. Это не государственная регистрация прав и не замена проверки телеканалом конкретной копии и способа распространения."
+    },
+    {
+      "id": "film-066",
+      "title": "Paywall: The Business of Scholarship",
+      "year": 2018,
+      "duration": "1 ч 4 мин",
+      "licenseType": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseStatus": "confirmed",
+      "broadcastStatus": "allowed_commercial",
+      "commercialUse": true,
+      "adBreaksAroundFilm": "yes",
+      "youtubeAndOtherPlatforms": "allowed_by_license",
+      "broadcastExplanation": "Коммерческий публичный показ/распространение разрешены указанной CC-лицензией при соблюдении её условий.",
+      "advertisingExplanation": "Да: коммерческие рекламные блоки вокруг фильма допустимы. Не удалять титры и не создавать впечатление, что автор поддерживает канал или рекламу.",
+      "platformExplanation": "Повторная публикация на YouTube и других площадках допускается по лицензии с атрибуцией. Доход по лицензии допустим; правила монетизации площадки и Content ID действуют отдельно.",
+      "attribution": "Jason Schmitt. «Paywall: The Business of Scholarship». Лицензия CC BY 4.0. Источник: https://commons.wikimedia.org/wiki/File:2018_documentary_%27Paywall_%E2%80%93_The_Business_of_Scholarship%27.ogg. Указать изменения, если они сделаны.",
+      "modifications": "Изменять можно при указании изменений; не приписывать правообладателю поддержку вашего канала или рекламы.",
+      "watchUrl": "https://commons.wikimedia.org/wiki/File:2018_documentary_%27Paywall_%E2%80%93_The_Business_of_Scholarship%27.ogg",
+      "evidenceLinks": [
+        {
+          "label": "Wikimedia Commons · видео и лицензия",
+          "url": "https://commons.wikimedia.org/wiki/File:2018_documentary_%27Paywall_%E2%80%93_The_Business_of_Scholarship%27.ogg"
+        },
+        {
+          "label": "Internet Archive · исходная копия",
+          "url": "https://archive.org/details/PaywallTheBusinessOfScholarshipFinalMovieMastered"
+        },
+        {
+          "label": "Сайт фильма",
+          "url": "https://paywallthemovie.com/"
+        },
+        {
+          "label": "Creative Commons · условия",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "sourceName": "Wikimedia Commons — файл CC BY 4.0",
+      "notes": "Страница файла Wikimedia Commons указывает CC BY 4.0 и связывает копию с оригиналом в Internet Archive и сайтом фильма. Лицензия допускает копирование, распространение и коммерческое использование в США и странах ЕС при указании авторства и ссылки на лицензию; сообщать об изменениях, если они внесены.",
+      "reviewNotes": "Редакционная проверка источника и лицензии. Это не государственная регистрация прав и не замена проверки телеканалом конкретной копии и способа распространения."
+    },
+    {
+      "id": "film-067",
+      "title": "MarginalizedAadhaar",
+      "year": 2021,
+      "duration": "1 ч 9 мин",
+      "licenseType": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseStatus": "confirmed",
+      "broadcastStatus": "allowed_commercial",
+      "commercialUse": true,
+      "adBreaksAroundFilm": "yes",
+      "youtubeAndOtherPlatforms": "allowed_by_license",
+      "broadcastExplanation": "Коммерческий публичный показ/распространение разрешены указанной CC-лицензией при соблюдении её условий.",
+      "advertisingExplanation": "Да: коммерческие рекламные блоки вокруг фильма допустимы. Не удалять титры и не создавать впечатление, что автор поддерживает канал или рекламу.",
+      "platformExplanation": "Повторная публикация на YouTube и других площадках допускается по лицензии с атрибуцией и ShareAlike. Доход по лицензии допустим; правила монетизации площадки и Content ID действуют отдельно.",
+      "attribution": "Subhashish Panigrahi. «MarginalizedAadhaar». Лицензия CC BY-SA 4.0. Источник: https://psubhashish.com/marginalized-aadhaar. При распространении адаптации соблюдать ShareAlike. Указать изменения, если они сделаны.",
+      "modifications": "Изменять можно; при распространении адаптации соблюдать ShareAlike и указать изменения.",
+      "watchUrl": "https://commons.wikimedia.org/wiki/File:MarginalizedAadhaar_2021.webm",
+      "evidenceLinks": [
+        {
+          "label": "Wikimedia Commons · полный фильм и лицензия",
+          "url": "https://commons.wikimedia.org/wiki/File:MarginalizedAadhaar_2021.webm"
+        },
+        {
+          "label": "Сайт режиссёра",
+          "url": "https://psubhashish.com/marginalized-aadhaar"
+        },
+        {
+          "label": "Creative Commons · условия",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "sourceName": "Wikimedia Commons / Subhashish Panigrahi",
+      "notes": "Правообладатель опубликовал полный файл под CC BY-SA 4.0; исходный сайт автора указывает фильм как его документальный фильм. Разрешено коммерческое распространение и публичный показ с атрибуцией. При адаптации/изменениях применить ту же или совместимую лицензию; соблюдать указание авторства и отметить изменения.",
+      "reviewNotes": "Редакционная проверка источника и лицензии. Это не государственная регистрация прав и не замена проверки телеканалом конкретной копии и способа распространения."
+    },
+    {
+      "id": "verified-film-004",
+      "title": "The Dabbler, the Dreamer, and the Man Who Broke the World",
+      "year": 2009,
+      "duration": "1 ч",
+      "licenseType": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "confirmed",
+      "broadcastStatus": "allowed_commercial",
+      "commercialUse": true,
+      "adBreaksAroundFilm": "yes",
+      "youtubeAndOtherPlatforms": "allowed_by_license",
+      "broadcastExplanation": "Коммерческий публичный показ/распространение разрешены указанной CC-лицензией при соблюдении её условий.",
+      "advertisingExplanation": "Да: коммерческие рекламные блоки вокруг фильма допустимы. Не удалять титры и не создавать впечатление, что автор поддерживает канал или рекламу.",
+      "platformExplanation": "Повторная публикация на YouTube и других площадках допускается по лицензии с атрибуцией и ShareAlike. Доход по лицензии допустим; правила монетизации площадки и Content ID действуют отдельно.",
+      "attribution": "Reid Gershbein. «The Dabbler, the Dreamer, and the Man Who Broke the World». Лицензия CC BY-SA 3.0. Источник: https://wiki.creativecommons.org/wiki/The_Dabbler.... При распространении адаптации соблюдать ShareAlike. Указать изменения, если они сделаны.",
+      "modifications": "Изменять можно; при распространении адаптации соблюдать ShareAlike и указать изменения.",
+      "watchUrl": "https://www.youtube.com/watch?v=9oZJAc6u9yU",
+      "evidenceLinks": [
+        {
+          "label": "Creative Commons · карточка и версия с лицензией",
+          "url": "https://wiki.creativecommons.org/wiki/The_Dabbler..."
+        },
+        {
+          "label": "Смотреть фильм на YouTube",
+          "url": "https://www.youtube.com/watch?v=9oZJAc6u9yU"
+        },
+        {
+          "label": "Creative Commons · условия",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ],
+      "sourceName": "Creative Commons Wiki / фильм Reid Gershbein",
+      "notes": "Каталог Creative Commons указывает полнометражный CC-лицензированный вариант фильма Reid Gershbein под CC BY-SA 3.0 и ссылается на оригинальную страницу Royal Baronial Theatre и версию Blip. Лицензия допускает коммерческое распространение при указании авторства и ShareAlike.",
+      "reviewNotes": "Редакционная проверка источника и лицензии. Это не государственная регистрация прав и не замена проверки телеканалом конкретной копии и способа распространения."
+    },
+    {
+      "id": "verified-film-005",
+      "title": "Four Eyed Monsters",
+      "year": 2005,
+      "duration": "1 ч 12 мин",
+      "licenseType": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "confirmed",
+      "broadcastStatus": "allowed_commercial",
+      "commercialUse": true,
+      "adBreaksAroundFilm": "yes",
+      "youtubeAndOtherPlatforms": "allowed_by_license",
+      "broadcastExplanation": "Коммерческий публичный показ/распространение разрешены указанной CC-лицензией при соблюдении её условий.",
+      "advertisingExplanation": "Да: коммерческие рекламные блоки вокруг фильма допустимы. Не удалять титры и не создавать впечатление, что автор поддерживает канал или рекламу.",
+      "platformExplanation": "Повторная публикация на YouTube и других площадках допускается по лицензии с атрибуцией и ShareAlike. Доход по лицензии допустим; правила монетизации площадки и Content ID действуют отдельно.",
+      "attribution": "Arin Crumley, Susan Buice. «Four Eyed Monsters». Лицензия CC BY-SA 3.0. Источник: https://vodo.net/foureyedmonsters. При распространении адаптации соблюдать ShareAlike. Указать изменения, если они сделаны.",
+      "modifications": "Изменять можно; при распространении адаптации соблюдать ShareAlike и указать изменения.",
+      "watchUrl": "https://www.youtube.com/watch?v=GRHvpvRYGao",
+      "evidenceLinks": [
+        {
+          "label": "Полный фильм · официальный канал создателей",
+          "url": "https://www.youtube.com/watch?v=GRHvpvRYGao"
+        },
+        {
+          "label": "VODO · выпуск фильма и лицензия CC BY-SA",
+          "url": "https://vodo.net/foureyedmonsters"
+        },
+        {
+          "label": "Creative Commons · условия",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "label": "Страница режиссёра",
+          "url": "https://arincrumley.wordpress.com/film/"
+        }
+      ],
+      "sourceName": "VODO / официальный канал Four Eyed Monsters",
+      "notes": "Фильм выпущен создателями на VODO под CC BY-SA 3.0; профиль LIRIS-ACCEDE указывает авторов Arin Crumley и Susan Buice, длительность 1:11:57 и эту же лицензию. CC BY-SA разрешает коммерческое распространение при указании авторства; адаптации должны соблюдать ShareAlike.",
+      "reviewNotes": "Редакционная проверка источника и лицензии. Это не государственная регистрация прав и не замена проверки телеканалом конкретной копии и способа распространения."
+    },
+    {
+      "id": "verified-film-006",
+      "title": "Panopticon",
+      "year": 2012,
+      "duration": "57 мин",
+      "licenseType": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "licenseStatus": "confirmed",
+      "broadcastStatus": "allowed_commercial",
+      "commercialUse": true,
+      "adBreaksAroundFilm": "yes",
+      "youtubeAndOtherPlatforms": "allowed_by_license",
+      "broadcastExplanation": "Коммерческий публичный показ/распространение разрешены указанной CC-лицензией при соблюдении её условий.",
+      "advertisingExplanation": "Да: коммерческие рекламные блоки вокруг фильма допустимы. Не удалять титры и не создавать впечатление, что автор поддерживает канал или рекламу.",
+      "platformExplanation": "Повторная публикация на YouTube и других площадках допускается по лицензии с атрибуцией. Доход по лицензии допустим; правила монетизации площадки и Content ID действуют отдельно.",
+      "attribution": "Peter Vlemmix. «Panopticon». Лицензия CC BY 3.0. Источник: https://commons.wikimedia.org/wiki/File:FULL_DOCUMENTARY_-_Panopticon_privacy_-_Peter_Vlemmix.webm. Указать изменения, если они сделаны.",
+      "modifications": "Изменять можно при указании изменений; не приписывать правообладателю поддержку вашего канала или рекламы.",
+      "watchUrl": "https://commons.wikimedia.org/wiki/File:FULL_DOCUMENTARY_-_Panopticon_privacy_-_Peter_Vlemmix.webm",
+      "evidenceLinks": [
+        {
+          "label": "Wikimedia Commons · видео и лицензия",
+          "url": "https://commons.wikimedia.org/wiki/File:FULL_DOCUMENTARY_-_Panopticon_privacy_-_Peter_Vlemmix.webm"
+        },
+        {
+          "label": "Полный фильм · YouTube автора",
+          "url": "https://www.youtube.com/watch?v=FUyB0Tsj6jE"
+        },
+        {
+          "label": "Creative Commons · условия",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        },
+        {
+          "label": "Страница режиссёра",
+          "url": "https://www.petervlemmix.com/"
+        }
+      ],
+      "sourceName": "Wikimedia Commons · полный фильм и лицензия",
+      "notes": "Страница полного файла Wikimedia Commons указывает CC BY 3.0; файл импортирован с YouTube и запись содержит идентификатор исходного ролика. Лицензия разрешает коммерческое копирование и распространение при указании автора, ссылки на лицензию и отметки об изменениях.",
+      "reviewNotes": "Редакционная проверка источника и лицензии. Это не государственная регистрация прав и не замена проверки телеканалом конкретной копии и способа распространения."
+    },
+    {
+      "id": "verified-film-007",
+      "title": "HOME",
+      "year": 2009,
+      "duration": "1 ч 33 мин",
+      "licenseType": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "confirmed",
+      "broadcastStatus": "allowed_commercial",
+      "commercialUse": true,
+      "adBreaksAroundFilm": "yes",
+      "youtubeAndOtherPlatforms": "allowed_by_license",
+      "broadcastExplanation": "Коммерческий публичный показ/распространение разрешены указанной CC-лицензией при соблюдении её условий.",
+      "advertisingExplanation": "Да: коммерческие рекламные блоки вокруг фильма допустимы. Не удалять титры и не создавать впечатление, что автор поддерживает канал или рекламу.",
+      "platformExplanation": "Повторная публикация на YouTube и других площадках допускается по лицензии с атрибуцией и ShareAlike. Доход по лицензии допустим; правила монетизации площадки и Content ID действуют отдельно.",
+      "attribution": "Yann Arthus-Bertrand. «HOME». Лицензия CC BY-SA 3.0. Источник: https://archive.org/details/Home2009. При распространении адаптации соблюдать ShareAlike. Указать изменения, если они сделаны.",
+      "modifications": "Изменять можно; при распространении адаптации соблюдать ShareAlike и указать изменения.",
+      "watchUrl": "https://archive.org/details/Home2009",
+      "evidenceLinks": [
+        {
+          "label": "Internet Archive · полный фильм",
+          "url": "https://archive.org/details/Home2009"
+        },
+        {
+          "label": "Полный фильм · канал Yann Arthus-Bertrand",
+          "url": "https://www.youtube.com/watch?v=g7DpYWR8vqA"
+        },
+        {
+          "label": "Каталог лицензии и длительности LIRIS-ACCEDE",
+          "url": "https://liris-accede.ec-lyon.fr/database.php"
+        },
+        {
+          "label": "Creative Commons · условия BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ],
+      "sourceName": "Internet Archive · полный фильм",
+      "notes": "Каталог LIRIS-ACCEDE указывает для Home Yann Arthus-Bertrand длительность 1:33:17 и лицензию CC BY-SA 3.0, со ссылкой на архивную копию Internet Archive. Атрибуция обязательна; распространение адаптаций на условиях ShareAlike.",
+      "reviewNotes": "Редакционная проверка источника и лицензии. У фильма есть разные языковые/монтажные версии; использовать конкретный вариант, соответствующий архивной записи и лицензии."
+    },
+    {
+      "id": "verified-film-008",
+      "title": "The Cosmonaut",
+      "year": 2013,
+      "duration": "1 ч 40 мин",
+      "licenseType": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "confirmed",
+      "broadcastStatus": "allowed_commercial",
+      "commercialUse": true,
+      "adBreaksAroundFilm": "yes",
+      "youtubeAndOtherPlatforms": "allowed_by_license",
+      "broadcastExplanation": "Коммерческий публичный показ/распространение разрешены указанной CC-лицензией при соблюдении её условий.",
+      "advertisingExplanation": "Да: коммерческие рекламные блоки вокруг фильма допустимы. Не удалять титры и не создавать впечатление, что автор поддерживает канал или рекламу.",
+      "platformExplanation": "Повторная публикация на YouTube и других площадках допускается по лицензии с атрибуцией и ShareAlike. Доход по лицензии допустим; правила монетизации площадки и Content ID действуют отдельно.",
+      "attribution": "Nicolás Alcalá / Riot Cinema. «The Cosmonaut». Лицензия CC BY-SA 3.0. Источник: https://archive.org/details/thecosmonaut. При распространении адаптации соблюдать ShareAlike. Указать изменения, если они сделаны.",
+      "modifications": "Изменять можно; при распространении адаптации соблюдать ShareAlike и указать изменения.",
+      "watchUrl": "https://archive.org/details/thecosmonaut",
+      "evidenceLinks": [
+        {
+          "label": "Internet Archive · полный фильм",
+          "url": "https://archive.org/details/thecosmonaut"
+        },
+        {
+          "label": "Riot Cinema · Creative Commons и коммерческое использование",
+          "url": "https://thecosmonaut.org/creative-commons/"
+        },
+        {
+          "label": "Riot Cinema · проект фильма",
+          "url": "https://www.thecosmonaut.org/proyecto/"
+        },
+        {
+          "label": "Полный фильм · онлайн-копия",
+          "url": "https://www.youtube.com/watch?v=Zmd7MdxbGfw"
+        },
+        {
+          "label": "Creative Commons · условия BY-SA 3.0",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ],
+      "sourceName": "Internet Archive · полный фильм",
+      "notes": "Официальная страница проекта Riot Cinema сообщает, что лицензия Attribution-ShareAlike применяется и к фильму, допускает коммерческое использование и требует указывать первоисточник; производные версии распространяются на тех же условиях.",
+      "reviewNotes": "Редакционная проверка источника и лицензии. Это не государственная регистрация прав и не замена проверки телеканалом конкретной копии и способа распространения."
+    },
+    {
+      "id": "verified-film-009",
+      "title": "Dominion",
+      "year": 2018,
+      "duration": "2 ч",
+      "licenseType": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseStatus": "confirmed",
+      "broadcastStatus": "allowed_commercial",
+      "commercialUse": true,
+      "adBreaksAroundFilm": "yes",
+      "youtubeAndOtherPlatforms": "allowed_by_license",
+      "broadcastExplanation": "Коммерческий публичный показ/распространение разрешены указанной CC-лицензией при соблюдении её условий.",
+      "advertisingExplanation": "Да: коммерческие рекламные блоки вокруг фильма допустимы. Не удалять титры и не создавать впечатление, что автор поддерживает канал или рекламу.",
+      "platformExplanation": "Повторная публикация на YouTube и других площадках допускается по лицензии с атрибуцией. Доход по лицензии допустим; правила монетизации площадки и Content ID действуют отдельно.",
+      "attribution": "Farm Transparency Project / Chris Delforce. «Dominion». Лицензия CC BY 4.0. Источник: https://www.dominionmovement.com/. Указать изменения, если они сделаны.",
+      "modifications": "Изменять можно при указании изменений; не приписывать правообладателю поддержку вашего канала или рекламы.",
+      "watchUrl": "https://www.youtube.com/watch?v=LQRAfJyEsko",
+      "evidenceLinks": [
+        {
+          "label": "Официальный сайт · смотреть фильм",
+          "url": "https://www.watchdominion.com/watch"
+        },
+        {
+          "label": "Официальная полная версия на YouTube",
+          "url": "https://www.youtube.com/watch?v=LQRAfJyEsko"
+        },
+        {
+          "label": "FAQ правообладателя · CC BY 4.0",
+          "url": "https://www.dominionmovement.com/faq"
+        },
+        {
+          "label": "Скачать фильм · официальный сайт",
+          "url": "https://www.dominionmovement.com/download"
+        },
+        {
+          "label": "Creative Commons · условия BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "Wikimedia Commons · полный видеофайл",
+          "url": "https://commons.wikimedia.org/wiki/File:Dominion_(2018)_–_full_documentary.webm"
+        }
+      ],
+      "sourceName": "Farm Transparency Project · официальный сайт фильма",
+      "notes": "FAQ правообладателя подтверждает Creative Commons Attribution 4.0 International для фильма. Публикация допускает распространение и коммерческое использование при атрибуции, ссылке на CC BY 4.0 и обозначении изменений. Страница загрузки также говорит о бесплатном распространении и повторной публикации. Перед эфиром использовать официальную полную версию без изменений либо отмечать сделанные изменения.",
+      "reviewNotes": "Проверена официальная лицензия и доступ к полной версии. Перед эфиром проверить выбранную языковую/монтажную версию, атрибуцию и применимые возрастные требования."
+    },
+    {
+      "id": "verified-film-010",
+      "title": "The Beginning of the End of Nuclear Weapons",
+      "year": 2019,
+      "duration": "55 мин 41 сек",
+      "licenseType": "CC BY 3.0 (копия Commons; каталог Pressenza указывает CC 4.0, подтип не уточнён)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "licenseStatus": "needs_confirmation",
+      "broadcastStatus": "conflict",
+      "commercialUse": false,
+      "adBreaksAroundFilm": "unknown",
+      "youtubeAndOtherPlatforms": "reupload_unknown",
+      "broadcastExplanation": "В источниках есть расхождение: Commons указывает CC BY 3.0, каталог Pressenza — CC 4.0 без точного подтипа. Коммерческие права требуют уточнения.",
+      "advertisingExplanation": "Не подтверждено. До запуска рекламы получить у правообладателя точный тип лицензии и подтверждение коммерческого показа.",
+      "platformExplanation": "Просмотр на исходной YouTube-странице доступен. Право повторной загрузки и монетизации не установлено до уточнения лицензии.",
+      "attribution": "Pressenza IPA / Álvaro Orús. «The Beginning of the End of Nuclear Weapons». Лицензия CC BY 3.0 (копия Commons; каталог Pressenza указывает CC 4.0, подтип не уточнён). Источник: https://www.pressenza.com/documentaries-catalogue/. Указать изменения, если они сделаны.",
+      "modifications": "Изменять можно при указании изменений; не приписывать правообладателю поддержку вашего канала или рекламы.",
+      "watchUrl": "https://www.youtube.com/watch?v=qzWyYuYLxlM",
+      "evidenceLinks": [
+        {
+          "label": "Pressenza · каталог и прямое разрешение телеэфира",
+          "url": "https://www.pressenza.com/documentaries-catalogue/"
+        },
+        {
+          "label": "Полный фильм · официальный YouTube Pressenza",
+          "url": "https://www.youtube.com/watch?v=qzWyYuYLxlM"
+        },
+        {
+          "label": "Полный файл и маркировка CC BY 3.0 · Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:The_Beginning_of_the_End_of_Nuclear_Weapons_(Full_length_version).webm"
+        },
+        {
+          "label": "Creative Commons · CC BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        },
+        {
+          "label": "Контакт Pressenza для организации показа",
+          "url": "https://www.pressenza.com/documentaries-catalogue/"
+        }
+      ],
+      "sourceName": "Pressenza · каталог фильмов для телеэфира",
+      "notes": "Полная копия на Wikimedia Commons указывает CC BY 3.0 (атрибуция Pressenza IPA; коммерческое распространение разрешено с указанием авторства, ссылки на лицензию и изменений). Каталог самого продюсера Pressenza говорит о Creative Commons 4.0 для своего списка фильмов, разрешающей бесплатное вещание телеканалами, но не уточняет разновидность CC 4.0. Из-за расхождения в версии лицензии эфирить именно файл Commons только после сверки с Pressenza; запись сохраняет конкретную маркировку копии CC BY 3.0 и ссылку на подтверждение Pressenza по телеэфиру.",
+      "reviewNotes": "Права на телеэфир прямо заявлены продюсером, но формулировки версий CC различаются между каталогом и загруженной копией. Перед использованием сверить конкретный мастер с правообладателем."
+    },
+    {
+      "id": "verified-film-011",
+      "title": "Universal Basic Income: Our Right to Live",
+      "year": 2018,
+      "duration": "56 мин",
+      "licenseType": "Creative Commons 4.0 (точный вариант не указан)",
+      "licenseUrl": "https://creativecommons.org/share-your-work/cclicenses/",
+      "licenseStatus": "needs_confirmation",
+      "broadcastStatus": "free_tv_claimed",
+      "commercialUse": false,
+      "adBreaksAroundFilm": "unknown",
+      "youtubeAndOtherPlatforms": "reupload_unknown",
+      "broadcastExplanation": "Каталог Pressenza заявляет бесплатный телеэфир для фильмов в каталоге, но не уточняет подтип CC 4.0 и коммерческие права.",
+      "advertisingExplanation": "Не подтверждено. До запуска рекламы получить у правообладателя точный тип лицензии и подтверждение коммерческого показа.",
+      "platformExplanation": "Просмотр на исходной YouTube-странице доступен. Право повторной загрузки и монетизации не установлено до уточнения лицензии.",
+      "attribution": "Pressenza IPA / Álvaro Orús. «Universal Basic Income: Our Right to Live». Лицензия Creative Commons 4.0 (точный вариант не указан). Источник: https://www.pressenza.com/documentaries-catalogue/. Указать изменения, если они сделаны.",
+      "modifications": "Изменять можно при указании изменений; не приписывать правообладателю поддержку вашего канала или рекламы.",
+      "watchUrl": "https://www.youtube.com/watch?v=WFUgsvsxtfk",
+      "evidenceLinks": [
+        {
+          "label": "Pressenza · каталог и условия телеэфира",
+          "url": "https://www.pressenza.com/documentaries-catalogue/"
+        },
+        {
+          "label": "Полный фильм · YouTube Pressenza IPA",
+          "url": "https://www.youtube.com/watch?v=WFUgsvsxtfk"
+        },
+        {
+          "label": "Creative Commons · лицензии",
+          "url": "https://creativecommons.org/share-your-work/cclicenses/"
+        }
+      ],
+      "sourceName": "Pressenza · каталог фильмов для телеэфира",
+      "notes": "Каталог продюсера Pressenza относит этот фильм к документальным фильмам под Creative Commons 4.0 и прямо говорит, что лицензия позволяет телеканалам транслировать их бесплатно. Страница не уточняет разновидность CC (например, BY или BY-SA) и не даёт отдельную лицензионную карточку для этого фильма. Перед эфиром запросить у Pressenza точную разновидность лицензии и соблюдать атрибуцию.",
+      "reviewNotes": "Проверено разрешение Pressenza на бесплатный телеэфир для фильмов из каталога, включая эту работу, и ссылка на полную версию. Перед эфиром уточнить разновидность Creative Commons 4.0 у продюсера."
+    },
+    {
+      "id": "verified-film-012",
+      "title": "They Sense It Will Be Dawn",
+      "year": 2019,
+      "duration": "56 мин",
+      "licenseType": "Creative Commons 4.0 (точный вариант не указан)",
+      "licenseUrl": "https://creativecommons.org/share-your-work/cclicenses/",
+      "licenseStatus": "needs_confirmation",
+      "broadcastStatus": "free_tv_claimed",
+      "commercialUse": false,
+      "adBreaksAroundFilm": "unknown",
+      "youtubeAndOtherPlatforms": "reupload_unknown",
+      "broadcastExplanation": "Каталог Pressenza заявляет бесплатный телеэфир для фильмов в каталоге, но не уточняет подтип CC 4.0 и коммерческие права.",
+      "advertisingExplanation": "Не подтверждено. До запуска рекламы получить у правообладателя точный тип лицензии и подтверждение коммерческого показа.",
+      "platformExplanation": "Просмотр на исходной YouTube-странице доступен. Право повторной загрузки и монетизации не установлено до уточнения лицензии.",
+      "attribution": "Pressenza IPA. «They Sense It Will Be Dawn». Лицензия Creative Commons 4.0 (точный вариант не указан). Источник: https://www.pressenza.com/documentaries-catalogue/. Указать изменения, если они сделаны.",
+      "modifications": "Изменять можно при указании изменений; не приписывать правообладателю поддержку вашего канала или рекламы.",
+      "watchUrl": "https://www.youtube.com/watch?v=YEAf1LNXoTA",
+      "evidenceLinks": [
+        {
+          "label": "Pressenza · лицензия и условия телеэфира",
+          "url": "https://www.pressenza.com/documentaries-catalogue/"
+        },
+        {
+          "label": "Полный фильм · YouTube Pressenza",
+          "url": "https://www.youtube.com/watch?v=YEAf1LNXoTA"
+        },
+        {
+          "label": "Трейлер · права отдельно не подтверждены",
+          "url": "https://www.youtube.com/watch?v=047PkjRKau0"
+        }
+      ],
+      "sourceName": "Pressenza · каталог фильмов для телеэфира",
+      "notes": "Каталог продюсера Pressenza относит этот фильм к фильмам под Creative Commons 4.0 и прямо заявляет, что телеканалы могут транслировать их бесплатно. Точная разновидность CC 4.0 на странице не названа, поэтому возможность именно коммерческого эфира с рекламой остаётся unknown до подтверждения. Ссылка на полный фильм есть в каталоге; отдельно размещённый трейлер не включать в эфир без подтверждения прав на трейлер.",
+      "reviewNotes": "Проверено право бесплатного телевизионного вещания по заявлению продюсера. Для коммерческой рекламы запросить точную разновидность CC-лицензии и разрешение у Pressenza."
+    },
+    {
+      "id": "verified-film-013",
+      "title": "Taking Flight",
+      "year": 2016,
+      "duration": "57 мин",
+      "licenseType": "Creative Commons 4.0 (точный вариант не указан)",
+      "licenseUrl": "https://creativecommons.org/share-your-work/cclicenses/",
+      "licenseStatus": "needs_confirmation",
+      "broadcastStatus": "free_tv_claimed",
+      "commercialUse": false,
+      "adBreaksAroundFilm": "unknown",
+      "youtubeAndOtherPlatforms": "reupload_unknown",
+      "broadcastExplanation": "Каталог Pressenza заявляет бесплатный телеэфир для фильмов в каталоге, но не уточняет подтип CC 4.0 и коммерческие права.",
+      "advertisingExplanation": "Не подтверждено. До запуска рекламы получить у правообладателя точный тип лицензии и подтверждение коммерческого показа.",
+      "platformExplanation": "Просмотр на исходной YouTube-странице доступен. Право повторной загрузки и монетизации не установлено до уточнения лицензии.",
+      "attribution": "Pressenza IPA. «Taking Flight». Лицензия Creative Commons 4.0 (точный вариант не указан). Источник: https://www.pressenza.com/documentaries-catalogue/. Указать изменения, если они сделаны.",
+      "modifications": "Изменять можно при указании изменений; не приписывать правообладателю поддержку вашего канала или рекламы.",
+      "watchUrl": "https://www.youtube.com/watch?v=c1nGAxTEccc",
+      "evidenceLinks": [
+        {
+          "label": "Pressenza · лицензия и условия телеэфира",
+          "url": "https://www.pressenza.com/documentaries-catalogue/"
+        },
+        {
+          "label": "Полная версия · YouTube Pressenza",
+          "url": "https://www.youtube.com/watch?v=c1nGAxTEccc"
+        }
+      ],
+      "sourceName": "Pressenza · каталог фильмов для телеэфира",
+      "notes": "Каталог Pressenza указывает для перечисленных в нём фильмов Creative Commons 4.0 и бесплатный телеэфир. Конкретный вариант CC 4.0 для этого фильма не указан; коммерческое размещение рекламы поэтому unknown до подтверждения. Полная версия связана из каталога продюсера.",
+      "reviewNotes": "Проверено по каталогу продюсера Pressenza; перед коммерческим эфиром запросить точный CC-тип и условия рекламы."
+    },
+    {
+      "id": "verified-film-014",
+      "title": "Travel Companions",
+      "year": 2015,
+      "duration": "56 мин",
+      "licenseType": "Creative Commons 4.0 (точный вариант не указан)",
+      "licenseUrl": "https://creativecommons.org/share-your-work/cclicenses/",
+      "licenseStatus": "needs_confirmation",
+      "broadcastStatus": "free_tv_claimed",
+      "commercialUse": false,
+      "adBreaksAroundFilm": "unknown",
+      "youtubeAndOtherPlatforms": "reupload_unknown",
+      "broadcastExplanation": "Каталог Pressenza заявляет бесплатный телеэфир для фильмов в каталоге, но не уточняет подтип CC 4.0 и коммерческие права.",
+      "advertisingExplanation": "Не подтверждено. До запуска рекламы получить у правообладателя точный тип лицензии и подтверждение коммерческого показа.",
+      "platformExplanation": "Просмотр на исходной YouTube-странице доступен. Право повторной загрузки и монетизации не установлено до уточнения лицензии.",
+      "attribution": "Pressenza IPA. «Travel Companions». Лицензия Creative Commons 4.0 (точный вариант не указан). Источник: https://www.pressenza.com/documentaries-catalogue/. Указать изменения, если они сделаны.",
+      "modifications": "Изменять можно при указании изменений; не приписывать правообладателю поддержку вашего канала или рекламы.",
+      "watchUrl": "https://www.youtube.com/watch?v=S3QLAi0bU9k",
+      "evidenceLinks": [
+        {
+          "label": "Pressenza · лицензия и условия телеэфира",
+          "url": "https://www.pressenza.com/documentaries-catalogue/"
+        },
+        {
+          "label": "Полная версия · YouTube Pressenza",
+          "url": "https://www.youtube.com/watch?v=S3QLAi0bU9k"
+        }
+      ],
+      "sourceName": "Pressenza · каталог фильмов для телеэфира",
+      "notes": "Каталог Pressenza указывает для перечисленных в нём фильмов Creative Commons 4.0 и бесплатный телеэфир. Конкретный вариант CC 4.0 для этого фильма не указан; коммерческое размещение рекламы поэтому unknown до подтверждения. Полная версия связана из каталога продюсера.",
+      "reviewNotes": "Проверено по каталогу продюсера Pressenza; перед коммерческим эфиром запросить точный CC-тип и условия рекламы."
+    },
+    {
+      "id": "verified-film-015",
+      "title": "Tears of Steel",
+      "year": 2012,
+      "duration": "12 мин",
+      "licenseType": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "licenseStatus": "confirmed",
+      "broadcastStatus": "allowed_commercial",
+      "commercialUse": true,
+      "adBreaksAroundFilm": "yes",
+      "youtubeAndOtherPlatforms": "allowed_by_license",
+      "broadcastExplanation": "Коммерческий публичный показ/распространение разрешены указанной CC-лицензией при соблюдении её условий.",
+      "advertisingExplanation": "Да: коммерческие рекламные блоки вокруг фильма допустимы. Не удалять титры и не создавать впечатление, что автор поддерживает канал или рекламу.",
+      "platformExplanation": "Повторная публикация на YouTube и других площадках допускается по лицензии с атрибуцией. Доход по лицензии допустим; правила монетизации площадки и Content ID действуют отдельно.",
+      "attribution": "Blender Foundation / Ian Hubert. «Tears of Steel». Лицензия CC BY 3.0. Источник: https://mango.blender.org/tears-of-steel/. Указать изменения, если они сделаны.",
+      "modifications": "Изменять можно при указании изменений; не приписывать правообладателю поддержку вашего канала или рекламы.",
+      "watchUrl": "https://mango.blender.org/tears-of-steel/",
+      "evidenceLinks": [
+        {
+          "label": "Страница фильма и лицензии Blender Foundation",
+          "url": "https://mango.blender.org/tears-of-steel/"
+        },
+        {
+          "label": "Полная версия и карточка прав (IFN)",
+          "url": "https://www.theindiefilmnetwork.com/movies/tears-of-steel"
+        },
+        {
+          "label": "Creative Commons BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "sourceName": "Blender Foundation / Mango Open Movie Project",
+      "notes": "Проект Blender указывает CC BY 3.0 для фильма. Лицензия допускает распространение и коммерческое использование при указании автора, ссылки на лицензию и изменений. Перед эфиром использовать копию с исходными титрами.",
+      "reviewNotes": "Проверка по публичным страницам проекта и каталога. Не является юридическим заключением о конкретном эфирном сигнале."
+    },
+    {
+      "id": "verified-film-016",
+      "title": "Breakfast at the Bodega",
+      "year": 2022,
+      "duration": "14 мин",
+      "licenseType": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "licenseStatus": "confirmed",
+      "broadcastStatus": "allowed_commercial",
+      "commercialUse": true,
+      "adBreaksAroundFilm": "yes",
+      "youtubeAndOtherPlatforms": "allowed_by_license",
+      "broadcastExplanation": "Коммерческий публичный показ/распространение разрешены указанной CC-лицензией при соблюдении её условий.",
+      "advertisingExplanation": "Да: коммерческие рекламные блоки вокруг фильма допустимы. Не удалять титры и не создавать впечатление, что автор поддерживает канал или рекламу.",
+      "platformExplanation": "Повторная публикация на YouTube и других площадках допускается по лицензии с атрибуцией. Доход по лицензии допустим; правила монетизации площадки и Content ID действуют отдельно.",
+      "attribution": "Marina Elise Barham. «Breakfast at the Bodega». Лицензия CC BY 3.0. Источник: https://www.theindiefilmnetwork.com/movies/breakfast-at-the-bodega. Указать изменения, если они сделаны.",
+      "modifications": "Изменять можно при указании изменений; не приписывать правообладателю поддержку вашего канала или рекламы.",
+      "watchUrl": "https://www.theindiefilmnetwork.com/movies/breakfast-at-the-bodega",
+      "evidenceLinks": [
+        {
+          "label": "Смотреть полную версию и проверить карточку прав",
+          "url": "https://www.theindiefilmnetwork.com/movies/breakfast-at-the-bodega"
+        },
+        {
+          "label": "Creative Commons BY 3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "sourceName": "Marina Elise Barham / Vimeo; карточка прав IFN",
+      "notes": "Карточка фильма указывает первоисточник создателя на Vimeo и лицензию CC BY 3.0. Разрешены коммерческое распространение и показ при указании автора и лицензии; использовать фильм с оригинальными титрами.",
+      "reviewNotes": "Проверка по публичным страницам фильма и каталога. Не является юридическим заключением о конкретном эфирном сигнале."
+    }
+  ],
+  "platformGuidance": {
+    "youtube": "YouTube разрешает монетизацию CC-контента, если лицензия действительно даёт коммерческие права. Отдельно действуют требования к монетизации и повторно используемому контенту; Content ID и заявки правообладателей могут ограничить монетизацию.",
+    "otherPlatforms": "CC BY/CC BY-SA разрешают распространение в любом формате/среде в пределах лицензии. Отдельно действуют правила площадки и права на музыку, кадры, исполнения и трейлеры."
+  }
+}
