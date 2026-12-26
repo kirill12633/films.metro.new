@@ -92,7 +92,8 @@ async function boot(){
  try{
   const data=await loadData();
   const licenses=new Map();
-  try{const r=await fetch(new URL('data/license_details.json',document.baseURI),{cache:'no-store'});if(r.ok){const d=await r.json();for(const x of d.films||[])licenses.set(x.id,x)}}catch{}\n  catalogRecords=new Map((data.catalog||[]).map(m=>[m.id,m]));licenseRecords=licenses;
+  try{const r=await fetch(new URL('data/license_details.json',document.baseURI),{cache:'no-store'});if(r.ok){const d=await r.json();for(const x of d.films||[])licenses.set(x.id,x)}}catch{}
+  catalogRecords=new Map((data.catalog||[]).map(m=>[m.id,m]));licenseRecords=licenses;
   if(cat?.hasAttribute('data-full-catalog'))setupCatalogFilters(data.catalog||[],licenses);else if(cat)renderCatalog(cat,data.catalog||[],licenses,12);
   if(pre)renderPremieres(pre,data.premieres||[]);
   if(sch)renderSchedule(sch,data.schedule||[]);
