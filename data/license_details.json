@@ -3,6 +3,102 @@
   "summary": "CC BY и CC BY-SA допускают коммерческое использование при соблюдении атрибуции и остальных условий. Запись об эфире относится только к указанной версии фильма и источникам.",
   "films": [
     {
+      "id": "ifn-payload-001",
+      "title": "Payload",
+      "year": 2012,
+      "duration": "18 мин",
+      "licenseType": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "confirmed",
+      "broadcastStatus": "allowed_commercial",
+      "commercialUse": true,
+      "adBreaksAroundFilm": "yes",
+      "youtubeAndOtherPlatforms": "allowed_by_license",
+      "broadcastExplanation": "Коммерческий эфир допускается по CC BY-SA 3.0 при атрибуции Stu Willis (Stuart Willis), указании источника и лицензии. При адаптации или изменениях соблюдать ShareAlike.",
+      "advertisingExplanation": "Коммерческие рекламные блоки вокруг фильма допустимы лицензией. Не встраивать рекламу внутрь фильма без отдельного согласия и не создавать впечатление, что автор поддерживает канал или рекламодателя.",
+      "platformExplanation": "Повторная публикация и монетизация допускаются по указанной CC BY-SA при атрибуции. При распространении переработанной версии соблюдать ShareAlike. Правила YouTube и Content ID применяются отдельно.",
+      "attribution": "Payload — Stu Willis (Stuart Willis). Источник: https://www.theindiefilmnetwork.com/movies/payload. Лицензия CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/. Указать изменения, если они сделаны.",
+      "modifications": "Можно распространять исходную копию. При переработке указать изменения и выпустить переработанную версию под той же или совместимой ShareAlike-лицензией.",
+      "watchUrl": "https://www.theindiefilmnetwork.com/movies/payload",
+      "evidenceLinks": [
+        {
+          "label": "Страница фильма, просмотр и права (IFN)",
+          "url": "https://www.theindiefilmnetwork.com/movies/payload"
+        },
+        {
+          "label": "CC BY-SA 3.0 · условия",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ],
+      "sourceName": "The IndieFilm Network · Open Cinema",
+      "notes": "IFN указывает фильм Stu Willis под CC BY-SA 3.0 и сообщает, что фильм показывается с оригинальными титрами.",
+      "reviewNotes": "Проверена страница IFN для указанного фильма и обозначенная ею CC-лицензия. Перед эфиром проверьте, что используется именно указанная версия с титрами."
+    },
+    {
+      "id": "ifn-096-001",
+      "title": "096",
+      "year": 2020,
+      "duration": "24 мин",
+      "licenseType": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "confirmed",
+      "broadcastStatus": "allowed_commercial",
+      "commercialUse": true,
+      "adBreaksAroundFilm": "yes",
+      "youtubeAndOtherPlatforms": "allowed_by_license",
+      "broadcastExplanation": "Коммерческий эфир допускается по CC BY-SA 3.0 при атрибуции Klay Abele (MrKlay), Dr Dan/SCP-096, указании источника и лицензии. При изменениях применить ShareAlike. IFN помечает материал как предназначенный взрослой аудитории.",
+      "advertisingExplanation": "Коммерческие рекламные блоки вокруг фильма допустимы лицензией. Не встраивать рекламу внутрь фильма без отдельного согласия и не создавать впечатление, что автор поддерживает канал или рекламодателя.",
+      "platformExplanation": "Повторная публикация и монетизация допускаются по указанной CC BY-SA при атрибуции. При распространении переработанной версии соблюдать ShareAlike. Правила YouTube и Content ID применяются отдельно.",
+      "attribution": "096 — Klay Abele (MrKlay); основано на SCP-096 by Dr Dan. Источник: https://www.theindiefilmnetwork.com/movies/096. Лицензия CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/. Указать изменения, если они сделаны.",
+      "modifications": "Можно распространять исходную копию. При переработке указать изменения и выпустить переработанную версию под той же или совместимой ShareAlike-лицензией.",
+      "watchUrl": "https://www.theindiefilmnetwork.com/movies/096",
+      "evidenceLinks": [
+        {
+          "label": "Страница фильма, просмотр и права (IFN)",
+          "url": "https://www.theindiefilmnetwork.com/movies/096"
+        },
+        {
+          "label": "CC BY-SA 3.0 · условия",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ],
+      "sourceName": "The IndieFilm Network · Open Cinema",
+      "notes": "IFN указывает CC BY-SA 3.0 для фильма MrKlay/Klay Abele и отдельно указывает, что персонаж SCP-096 by Dr Dan используется по CC BY-SA 3.0. Страница предупреждает о пугающих сценах и взрослом содержании.",
+      "reviewNotes": "Проверена страница IFN для указанного фильма и обозначенная ею CC-лицензия. Перед эфиром проверьте, что используется именно указанная версия с титрами."
+    },
+    {
+      "id": "ifn-mage-porob-001",
+      "title": "Mage Porob",
+      "year": 2019,
+      "duration": "41 мин",
+      "licenseType": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseStatus": "confirmed",
+      "broadcastStatus": "allowed_commercial",
+      "commercialUse": true,
+      "adBreaksAroundFilm": "yes",
+      "youtubeAndOtherPlatforms": "allowed_by_license",
+      "broadcastExplanation": "Коммерческий эфир по CC BY-SA 4.0 допускается при указании Subhashish Panigrahi (O Foundation), ссылки на источник и лицензию. При изменении копии указать изменения и выпустить адаптацию под той же или совместимой лицензией.",
+      "advertisingExplanation": "Коммерческие рекламные блоки вокруг фильма допустимы лицензией. Не встраивать рекламу внутрь фильма без отдельного согласия и не создавать впечатление, что автор поддерживает канал или рекламодателя.",
+      "platformExplanation": "Повторная публикация и монетизация допускаются по указанной CC BY-SA при атрибуции. При распространении переработанной версии соблюдать ShareAlike. Правила YouTube и Content ID применяются отдельно.",
+      "attribution": "Mage Porob — Subhashish Panigrahi (O Foundation). Источник: https://www.theindiefilmnetwork.com/movies/mage-porob. Лицензия CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Указать изменения, если они сделаны.",
+      "modifications": "Можно распространять исходную копию. При переработке указать изменения и выпустить переработанную версию под той же или совместимой ShareAlike-лицензией.",
+      "watchUrl": "https://www.theindiefilmnetwork.com/movies/mage-porob",
+      "evidenceLinks": [
+        {
+          "label": "Страница фильма, просмотр и права (IFN)",
+          "url": "https://www.theindiefilmnetwork.com/movies/mage-porob"
+        },
+        {
+          "label": "CC BY-SA 4.0 · условия",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "sourceName": "The IndieFilm Network · Open Cinema",
+      "notes": "Страница IFN указывает фильм «Mage Porob» под CC BY-SA 4.0; IFN сообщает, что показанная копия сохранена с оригинальными титрами и не изменена, кроме перекодирования.",
+      "reviewNotes": "Проверена страница IFN для указанного фильма и обозначенная ею CC-лицензия. Перед эфиром проверьте, что используется именно указанная версия с титрами."
+    },
+    {
       "id": "commons-knowledge-everyone-001",
       "title": "Knowledge for Everyone",
       "year": 2014,
