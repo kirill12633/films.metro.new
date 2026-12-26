@@ -1,13 +1,142 @@
 {
   "updatedAt": "2026-12-26",
   "counts": {
-    "total": 1083,
-    "verified": 12,
+    "total": 1086,
+    "verified": 15,
     "sourceClaims": 1,
     "needsReview": 991,
     "unknown": 79
   },
   "catalog": [
+    {
+      "id": "ifn-payload-001",
+      "title": "Payload",
+      "originalTitle": "Payload",
+      "year": 2012,
+      "country": "Австралия",
+      "genre": "Фантастика",
+      "description": "Научно-фантастическая короткометражка о семье, живущей в тени космического лифта в антиутопическом будущем.",
+      "poster": "",
+      "watchUrl": "https://www.theindiefilmnetwork.com/movies/payload",
+      "sourceUrl": "https://www.theindiefilmnetwork.com/movies/payload",
+      "sourceName": "The IndieFilm Network · Open Cinema",
+      "director": "Stuart Willis",
+      "language": "Английский",
+      "duration": "18 мин",
+      "ageRating": "Не указан",
+      "type": "short",
+      "catalogGroup": "IFN Open Cinema: CC BY-SA",
+      "rightsStatus": "confirmed",
+      "rightsLabel": "CC BY-SA 3.0 подтверждена",
+      "caveat": "Сохранить оригинальные титры и указание лицензии. Указать автора, источник и ссылку на CC BY-SA; при адаптации соблюдать ShareAlike.",
+      "license": {
+        "status": "creative_commons",
+        "name": "CC BY-SA 3.0",
+        "evidenceUrl": "https://www.theindiefilmnetwork.com/movies/payload",
+        "notes": "IFN указывает «Payload» by Stu Willis (Stuart Willis) под CC BY-SA 3.0 и сообщает, что фильм показывается с оригинальными титрами."
+      },
+      "broadcastRights": {
+        "status": "licensed",
+        "evidenceUrl": "https://www.theindiefilmnetwork.com/movies/payload",
+        "notes": "Коммерческий эфир допускается по CC BY-SA 3.0 при атрибуции Stu Willis/Stuart Willis, указании источника и лицензии. При адаптации или изменениях соблюдать ShareAlike."
+      },
+      "sourceLinks": [
+        {
+          "label": "Страница фильма, просмотр и права (IFN)",
+          "url": "https://www.theindiefilmnetwork.com/movies/payload"
+        },
+        {
+          "label": "CC BY-SA 3.0 · условия",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "ifn-096-001",
+      "title": "096",
+      "originalTitle": "096",
+      "year": 2020,
+      "country": "США",
+      "genre": "Фантастика, Ужасы",
+      "description": "Игровая короткометражка о расследовании инцидента с существом SCP-096; в основе использован текст Dr Dan по лицензии CC BY-SA 3.0.",
+      "poster": "",
+      "watchUrl": "https://www.theindiefilmnetwork.com/movies/096",
+      "sourceUrl": "https://www.theindiefilmnetwork.com/movies/096",
+      "sourceName": "The IndieFilm Network · Open Cinema",
+      "director": "Klay Abele",
+      "language": "Английский",
+      "duration": "24 мин",
+      "ageRating": "Для взрослой аудитории",
+      "type": "short",
+      "catalogGroup": "IFN Open Cinema: CC BY-SA",
+      "rightsStatus": "confirmed",
+      "rightsLabel": "CC BY-SA 3.0 подтверждена",
+      "caveat": "Взрослое содержание. Указать Klay Abele (MrKlay), Dr Dan/SCP-096, источник и CC BY-SA 3.0; соблюдать ShareAlike.",
+      "license": {
+        "status": "creative_commons",
+        "name": "CC BY-SA 3.0",
+        "evidenceUrl": "https://www.theindiefilmnetwork.com/movies/096",
+        "notes": "IFN указывает CC BY-SA 3.0 для фильма MrKlay/Klay Abele и отдельно отмечает основу SCP-096 by Dr Dan по той же лицензии. Сохранять кредиты обоих правообладателей и ShareAlike."
+      },
+      "broadcastRights": {
+        "status": "licensed",
+        "evidenceUrl": "https://www.theindiefilmnetwork.com/movies/096",
+        "notes": "Коммерческий эфир допускается по CC BY-SA 3.0 при атрибуции Klay Abele (MrKlay), Dr Dan/SCP-096, указании источника и лицензии. При изменениях применить ShareAlike. Карточка IFN предупреждает о пугающих сценах и контенте для взрослой аудитории."
+      },
+      "sourceLinks": [
+        {
+          "label": "Страница фильма, просмотр и права (IFN)",
+          "url": "https://www.theindiefilmnetwork.com/movies/096"
+        },
+        {
+          "label": "CC BY-SA 3.0 · условия",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "id": "ifn-mage-porob-001",
+      "title": "Mage Porob",
+      "originalTitle": "Mage Porob",
+      "year": 2019,
+      "country": "Индия",
+      "genre": "Документальный",
+      "description": "Документальный фильм о фестивале Mage Porob в деревне Кешпада и о традициях, языке и жизни общины Ho.",
+      "poster": "",
+      "watchUrl": "https://www.theindiefilmnetwork.com/movies/mage-porob",
+      "sourceUrl": "https://www.theindiefilmnetwork.com/movies/mage-porob",
+      "sourceName": "The IndieFilm Network · Open Cinema",
+      "director": "Subhashish Panigrahi",
+      "language": "Язык Ho, английские субтитры",
+      "duration": "41 мин",
+      "ageRating": "Не указан",
+      "type": "short",
+      "catalogGroup": "IFN Open Cinema: CC BY-SA",
+      "rightsStatus": "confirmed",
+      "rightsLabel": "CC BY-SA 4.0 подтверждена",
+      "caveat": "При эфире указать Subhashish Panigrahi и O Foundation, источник и CC BY-SA 4.0. При адаптации соблюдать ShareAlike.",
+      "license": {
+        "status": "creative_commons",
+        "name": "CC BY-SA 4.0",
+        "evidenceUrl": "https://www.theindiefilmnetwork.com/movies/mage-porob",
+        "notes": "Страница IFN указывает фильм «Mage Porob» by Subhashish Panigrahi (O Foundation) под CC BY-SA 4.0; просмотренная копия показана с исходными титрами, без изменений, кроме перекодирования."
+      },
+      "broadcastRights": {
+        "status": "licensed",
+        "evidenceUrl": "https://www.theindiefilmnetwork.com/movies/mage-porob",
+        "notes": "Коммерческий эфир по CC BY-SA 4.0 допускается при указании Subhashish Panigrahi (O Foundation), ссылки на источник и лицензию. При изменении копии указать изменения и выпустить адаптацию под той же или совместимой лицензией."
+      },
+      "sourceLinks": [
+        {
+          "label": "Страница фильма, просмотр и права (IFN)",
+          "url": "https://www.theindiefilmnetwork.com/movies/mage-porob"
+        },
+        {
+          "label": "CC BY-SA 4.0 · условия",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
     {
       "id": "commons-knowledge-everyone-001",
       "title": "Knowledge for Everyone",
