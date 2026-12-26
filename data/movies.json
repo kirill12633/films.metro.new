@@ -2,10 +2,10 @@
   "updatedAt": "2026-12-26",
   "counts": {
     "total": 1086,
-    "verified": 15,
+    "verified": 14,
     "sourceClaims": 1,
     "needsReview": 991,
-    "unknown": 79
+    "unknown": 80
   },
   "catalog": [
     {
@@ -1041,39 +1041,44 @@
       "genre": "Драма, Экспериментальный фильм",
       "description": "Независимый полнометражный фильм, созданный Рейдом Гершбайном и участниками Two Week Film Collective.",
       "poster": "",
-      "watchUrl": "https://www.youtube.com/watch?v=9oZJAc6u9yU",
-      "sourceUrl": "https://wiki.creativecommons.org/wiki/The_Dabbler...",
-      "sourceName": "Creative Commons Wiki / фильм Reid Gershbein",
+      "watchUrl": "https://cinefon.com/title/the-dabbler/",
+      "sourceUrl": "https://cinefon.com/title/the-dabbler/",
+      "sourceName": "Cinefon · просмотр; CC Public Wiki · архивированная запись лицензии",
       "director": "Reid Gershbein",
       "language": "Английский",
       "duration": "1 ч",
       "ageRating": "Не указан",
       "type": "movie",
       "catalogGroup": "Наши проверенные записи",
-      "rightsStatus": "confirmed",
-      "rightsLabel": "Лицензия подтверждена",
-      "caveat": "Проверенная запись. Соблюдать указанные условия атрибуции и ShareAlike, если применимо.",
+      "rightsStatus": "unknown",
+      "rightsLabel": "Права требуют подтверждения",
+      "caveat": "Cinefon и архивная запись Creative Commons указывают CC BY-SA 3.0, но исходная страница автора архивирована. До проверки оригинального файла не считать разрешение на телеэфир и рекламу подтверждённым.",
       "license": {
-        "status": "creative_commons",
-        "evidenceUrl": "https://wiki.creativecommons.org/wiki/The_Dabbler...",
-        "notes": "Каталог Creative Commons указывает полнометражный CC-лицензированный вариант фильма Reid Gershbein под CC BY-SA 3.0 и ссылается на оригинальную страницу Royal Baronial Theatre и версию Blip. Лицензия допускает коммерческое распространение при указании авторства и ShareAlike."
+        "status": "source_claim",
+        "name": "CC BY-SA 3.0 (заявлено, не подтверждено)",
+        "evidenceUrl": "https://wiki.creativecommons.org/The_Dabbler...",
+        "notes": "Cinefon показывает фильм и указывает CC BY-SA 3.0, ссылаясь на архивированную страницу Royal Baronial Theatre. Архивная запись Creative Commons также фиксирует эту лицензию и старую копию на Blip.tv. Текущего подтверждения от правообладателя/автора для используемой версии найти не удалось."
       },
       "broadcastRights": {
-        "status": "licensed",
-        "evidenceUrl": "https://wiki.creativecommons.org/wiki/The_Dabbler...",
-        "notes": "Для фильма указан CC BY-SA 3.0, лицензия не содержит ограничения NC и допускает коммерческий показ. Указывать Reid Gershbein и CC BY-SA 3.0, соблюдать ShareAlike при распространении адаптированной версии. Доступная полная версия проверена на YouTube; у видеозаписи указана Creative Commons лицензия."
+        "status": "unknown",
+        "evidenceUrl": "https://cinefon.com/title/the-dabbler/",
+        "notes": "Не считать коммерческий телеэфир, рекламные блоки или повторную загрузку подтверждёнными до проверки исходной лицензии и полного видео с сохранёнными титрами."
       },
       "sourceLinks": [
         {
-          "label": "Creative Commons · карточка и версия с лицензией",
-          "url": "https://wiki.creativecommons.org/wiki/The_Dabbler..."
+          "label": "Cinefon · фильм, просмотр и заявленная лицензия",
+          "url": "https://cinefon.com/title/the-dabbler/"
         },
         {
-          "label": "Смотреть фильм на YouTube",
-          "url": "https://www.youtube.com/watch?v=9oZJAc6u9yU"
+          "label": "Creative Commons Public Wiki · архивная запись",
+          "url": "https://wiki.creativecommons.org/The_Dabbler..."
         },
         {
-          "label": "Creative Commons · условия",
+          "label": "Internet Archive · запись источника Cinefon",
+          "url": "https://archive.org/details/the-dabbler-the-dreamer-and-the-man-who-broke-the-world"
+        },
+        {
+          "label": "Creative Commons · условия CC BY-SA 3.0",
           "url": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ]
