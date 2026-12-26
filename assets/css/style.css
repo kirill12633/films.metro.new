@@ -258,3 +258,10 @@ footer { border-top: 1px solid var(--border); padding: 48px 0; color: var(--mute
  .film-modal-details { grid-template-columns:1fr; gap:3px; }
  .film-modal-details dd { margin-bottom:9px; }
 }
+
+/* Whole film card opens details; links and disclosure keep their own actions */
+.film-card { cursor:pointer; transition:border-color .15s ease, transform .15s ease; }
+.film-card:hover { border-color:var(--accent); transform:translateY(-2px); }
+.film-card:focus-within { border-color:var(--accent); }
+.film-card .film-genre { margin-top:4px; color:var(--muted); line-height:1.45; }
+.film-open { position:relative; z-index:1; }
