@@ -515,6 +515,10 @@
         {
           "label": "Creative Commons · условия",
           "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "IFN · смотреть, титры и лицензия CC BY 4.0",
+          "url": "https://www.theindiefilmnetwork.com/movies/paywall-the-business-of-scholarship"
         }
       ],
       "catalogGroups": [
@@ -837,6 +841,10 @@
         {
           "label": "Страница режиссёра",
           "url": "https://www.petervlemmix.com/"
+        },
+        {
+          "label": "IFN · смотреть, титры и лицензия CC BY 3.0",
+          "url": "https://www.theindiefilmnetwork.com/movies/panopticon"
         }
       ]
     },
@@ -15156,6 +15164,10 @@
         {
           "label": "Открыть источник",
           "url": "https://commons.wikimedia.org/wiki/Category%3ABattling_Butler"
+        },
+        {
+          "label": "IFN · смотреть, титры и лицензия CC BY 4.0",
+          "url": "https://www.theindiefilmnetwork.com/movies/paywall-the-business-of-scholarship"
         }
       ]
     },
