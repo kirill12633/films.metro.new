@@ -3,6 +3,38 @@
   "summary": "CC BY и CC BY-SA допускают коммерческое использование при соблюдении атрибуции и остальных условий. Запись об эфире относится только к указанной версии фильма и источникам.",
   "films": [
     {
+      "id": "commons-knowledge-everyone-001",
+      "title": "Knowledge for Everyone",
+      "year": 2014,
+      "duration": "21 мин 26 сек",
+      "licenseType": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "licenseStatus": "confirmed",
+      "broadcastStatus": "allowed_commercial",
+      "commercialUse": true,
+      "adBreaksAroundFilm": "yes",
+      "youtubeAndOtherPlatforms": "allowed_by_license",
+      "broadcastExplanation": "Коммерческий эфир допустим по CC BY-SA 3.0 при указании Wikimedia Foundation, Victor Grigas, Charlene Music, ссылки на источник и лицензию; сохранять исходные титры. Не создавать впечатление поддержки канала Wikimedia.",
+      "advertisingExplanation": "Коммерческие рекламные блоки вокруг фильма допустимы лицензией. Отдельное встраивание рекламы внутрь фильма этим не разрешается.",
+      "platformExplanation": "Повторная публикация видеофайла и монетизация допускаются по CC BY-SA 3.0 с атрибуцией. При адаптации соблюдать ShareAlike. Правила YouTube и претензии к отдельным товарным знакам проверять отдельно.",
+      "attribution": "Knowledge for Everyone — Wikimedia Foundation, Victor Grigas, Charlene Music. Источник: https://commons.wikimedia.org/wiki/File:Knowledge_for_Everyone.webm. Лицензия CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/. Изменения: не вносились (если копия не перерабатывается).",
+      "modifications": "Можно распространять исходную копию. При переработке указать изменения и соблюдать ShareAlike.",
+      "watchUrl": "https://commons.wikimedia.org/wiki/File:Knowledge_for_Everyone.webm",
+      "evidenceLinks": [
+        {
+          "label": "Файл и лицензия на Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Knowledge_for_Everyone.webm"
+        },
+        {
+          "label": "CC BY-SA 3.0 · условия",
+          "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ],
+      "sourceName": "Wikimedia Commons · Wikimedia Foundation",
+      "notes": "Wikimedia Commons указывает длину 21:26 и лицензию CC BY-SA 3.0; страница отмечает, что файл включает знаки Wikimedia и предупреждает, что эта лицензия не заменяет правила использования товарных знаков.",
+      "reviewNotes": "Проверена конкретная страница файла и лицензии. Перед эфиром проверьте, что используемая копия — именно указанная версия, включая титры."
+    },
+    {
       "id": "film-065",
       "title": "Valkaama",
       "year": 2010,
