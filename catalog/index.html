@@ -5,7 +5,7 @@
 <script>document.write('<base href="'+(location.hostname === 'kirill12633.github.io' ? '/films.metro.new/' : '/')+'">');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Каталог фильмов — Metro New</title>
-<meta name="description" content="Каталог фильмов Metro New с источниками, условиями просмотра и подробными лицензиями.">
+<meta name="description" content="Каталог Metro New: поиск и подробные фильтры по фильмам, стране, жанру, году и статусу прав.">
 <link rel="canonical" href="https://films.metro.new/catalog/">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -17,8 +17,24 @@
 </ul></nav>
 <div class="header-actions"><button class="theme-btn" data-theme-toggle aria-label="Переключить тему">◐</button><button class="burger" data-burger aria-label="Меню">☰</button></div>
 </div></header>
-<section style="padding:48px 0 0;"><div class="container"><div class="section-head"><div><h1 style="font-size:32px;">Каталог фильмов</h1><p style="color:var(--muted);margin-top:8px;">Просмотр, источник и статус прав указаны в карточке каждого фильма.</p></div><a href="licenses/">Подробные условия лицензий →</a></div></div></section>
-<section style="padding-top:16px;"><div class="container"><div class="grid" data-catalog></div></div></section>
-<footer><div class="container"><div class="footer-bottom"><span>© <span data-year></span> Метро New. Все права защищены.</span><span>films.metro.new</span></div></div></footer>
+<main>
+<section style="padding:48px 0 20px;"><div class="container"><h1 style="font-size:32px;">Каталог фильмов</h1><p style="color:var(--muted);margin-top:8px;">Ищи фильмы, отбирай по параметрам и раскрывай карточку, чтобы посмотреть источник и условия прав.</p>
+<div class="catalog-tools">
+<h2>Фильтры каталога</h2>
+<div class="filters-grid">
+<div class="filter-field filter-field-wide"><label for="filter-q">Название, описание, автор или лицензия</label><input id="filter-q" type="search" data-filter-q placeholder="Например, «комедия» или CC BY-SA"></div>
+<div class="filter-field"><label for="filter-genre">Жанр</label><select id="filter-genre" data-filter-genre><option value="">Все</option></select></div>
+<div class="filter-field"><label for="filter-country">Страна</label><select id="filter-country" data-filter-country><option value="">Все страны</option></select></div>
+<div class="filter-field"><label for="filter-source">Каталог-источник</label><select id="filter-source" data-filter-source><option value="">Все источники</option><option>Наши проверенные записи</option><option>Каталог Metro New</option><option>Список эфира (нужна перепроверка)</option><option>Commons: подборка PD</option></select></div>
+<div class="filter-field"><label for="filter-rights">Статус прав</label><select id="filter-rights" data-filter-rights><option value="">Все статусы</option><option value="confirmed">Лицензия подтверждена</option><option value="source_claim">Заявлено в исходных данных</option><option value="needs_review">Требует проверки</option><option value="unknown">Неизвестно</option></select></div>
+<div class="filter-field"><label for="filter-from">Год от</label><input id="filter-from" type="number" min="1880" max="2100" data-filter-year-from placeholder="Например, 1920"></div>
+<div class="filter-field"><label for="filter-to">Год до</label><input id="filter-to" type="number" min="1880" max="2100" data-filter-year-to placeholder="Например, 2025"></div>
+<div class="filter-field"><label for="filter-sort">Сортировка</label><select id="filter-sort" data-filter-sort><option value="year-desc">Сначала новые</option><option value="year-asc">Сначала старые</option><option value="title">По названию</option></select></div>
+</div>
+<div class="filter-actions"><span class="filter-count" data-results-count aria-live="polite">Загружаем каталог…</span><button class="filter-reset" type="button" data-filter-reset>Сбросить фильтры</button></div>
+</div></div></section>
+<section style="padding-top:12px;"><div class="container"><div class="grid" data-catalog data-full-catalog="true"></div><div class="catalog-pagination" data-pagination hidden><button class="page-button" type="button" data-page-prev>← Назад</button><span data-page-indicator></span><button class="page-button" type="button" data-page-next>Дальше →</button></div></div></section>
+</main>
+<footer><div class="container"><div class="footer-bottom"><span>© <span data-year></span> Метро New. Все права защищены.</span><span><a href="licenses/">Права и лицензии</a> · films.metro.new</span></div></div></footer>
 <script type="module" src="assets/js/app.js"></script>
 </body></html>
