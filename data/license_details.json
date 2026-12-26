@@ -251,36 +251,40 @@
       "title": "The Dabbler, the Dreamer, and the Man Who Broke the World",
       "year": 2009,
       "duration": "1 ч",
-      "licenseType": "CC BY-SA 3.0",
+      "licenseType": "CC BY-SA 3.0 (заявлено, требует подтверждения)",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "licenseStatus": "confirmed",
-      "broadcastStatus": "allowed_commercial",
-      "commercialUse": true,
-      "adBreaksAroundFilm": "yes",
-      "youtubeAndOtherPlatforms": "allowed_by_license",
-      "broadcastExplanation": "Коммерческий публичный показ/распространение разрешены указанной CC-лицензией при соблюдении её условий.",
-      "advertisingExplanation": "Да: коммерческие рекламные блоки вокруг фильма допустимы. Не удалять титры и не создавать впечатление, что автор поддерживает канал или рекламу.",
-      "platformExplanation": "Повторная публикация на YouTube и других площадках допускается по лицензии с атрибуцией и ShareAlike. Доход по лицензии допустим; правила монетизации площадки и Content ID действуют отдельно.",
-      "attribution": "Reid Gershbein. «The Dabbler, the Dreamer, and the Man Who Broke the World». Лицензия CC BY-SA 3.0. Источник: https://wiki.creativecommons.org/wiki/The_Dabbler.... При распространении адаптации соблюдать ShareAlike. Указать изменения, если они сделаны.",
-      "modifications": "Изменять можно; при распространении адаптации соблюдать ShareAlike и указать изменения.",
-      "watchUrl": "https://www.youtube.com/watch?v=9oZJAc6u9yU",
+      "licenseStatus": "unknown",
+      "broadcastStatus": "unknown",
+      "commercialUse": null,
+      "adBreaksAroundFilm": "unknown",
+      "youtubeAndOtherPlatforms": "unknown",
+      "broadcastExplanation": "Пока не подтверждено для конкретной версии фильма. Сначала нужно проверить оригинальный источник лицензии и титры.",
+      "advertisingExplanation": "Не подтверждено. Не считать рекламные блоки разрешёнными по этой записи до проверки лицензии правообладателя.",
+      "platformExplanation": "Не подтверждено для перепубликации или монетизации. Страница Cinefon даёт просмотр, но это само по себе не доказывает право загружать фильм на другие площадки.",
+      "attribution": "Cinefon указывает Reid Gershbein и CC BY-SA 3.0; перед использованием получить подтверждение правообладателя и сверить требуемую атрибуцию с исходной лицензией.",
+      "modifications": "Не изменять и не распространять повторно, пока не подтверждены права на конкретную версию.",
+      "watchUrl": "https://cinefon.com/title/the-dabbler/",
       "evidenceLinks": [
         {
-          "label": "Creative Commons · карточка и версия с лицензией",
-          "url": "https://wiki.creativecommons.org/wiki/The_Dabbler..."
+          "label": "Cinefon · просмотр и лицензия, указанная площадкой",
+          "url": "https://cinefon.com/title/the-dabbler/"
         },
         {
-          "label": "Смотреть фильм на YouTube",
-          "url": "https://www.youtube.com/watch?v=9oZJAc6u9yU"
+          "label": "Creative Commons Public Wiki · старая запись лицензии",
+          "url": "https://wiki.creativecommons.org/The_Dabbler..."
         },
         {
-          "label": "Creative Commons · условия",
+          "label": "Internet Archive · архивная запись",
+          "url": "https://archive.org/details/the-dabbler-the-dreamer-and-the-man-who-broke-the-world"
+        },
+        {
+          "label": "CC BY-SA 3.0 · условия лицензии",
           "url": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "sourceName": "Creative Commons Wiki / фильм Reid Gershbein",
-      "notes": "Каталог Creative Commons указывает полнометражный CC-лицензированный вариант фильма Reid Gershbein под CC BY-SA 3.0 и ссылается на оригинальную страницу Royal Baronial Theatre и версию Blip. Лицензия допускает коммерческое распространение при указании авторства и ShareAlike.",
-      "reviewNotes": "Редакционная проверка источника и лицензии. Это не государственная регистрация прав и не замена проверки телеканалом конкретной копии и способа распространения."
+      "notes": "Фильм и страница просмотра доступны на Cinefon; площадка сообщает, что показывает его по выбранной создателями лицензии CC BY-SA 3.0. Creative Commons Public Wiki также хранит старую запись с ссылкой на оригинальную страницу, помеченную как архивированная. Поскольку действующее первичное подтверждение для полной копии не удалось проверить, статус прав оставлен unknown.",
+      "reviewNotes": "Проверена текущая страница просмотра Cinefon и архивная запись Creative Commons. Проверить доступность источника правообладателя и лицензию конкретной копии перед эфиром."
     },
     {
       "id": "verified-film-005",
